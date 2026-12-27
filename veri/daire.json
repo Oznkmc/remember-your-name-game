@@ -1,0 +1,1531 @@
+{
+	"d_giris": {
+		"satir": [
+			[
+				"ic",
+				"Nefes Pansiyonu, otuz beş numara. Yatağımla masam arasında dört adım var."
+			]
+		]
+	},
+	"d_yatak": {
+		"satir": [
+			[
+				"ic",
+				"Yatağın yalnız duvar tarafında yatıyorum. Öbür tarafı hâlâ dolu gibi."
+			]
+		]
+	},
+	"d_cerceve": {
+		"satir": [
+			[
+				"ic",
+				"Yüzüstü yatırdım. Masadakilerde sırtımız dönük, onlara bakabiliyorum. Bunda Defne doğrudan bana bakıyor."
+			]
+		]
+	},
+	"d_bavul": {
+		"satir": [
+			[
+				"ic",
+				"Buraya taşındığım günden beri açmadım. İçinde ne olduğunu biliyorum. Açarsam yerleşmiş olurum."
+			]
+		]
+	},
+	"d_daktilo": {
+		"dur": true,
+		"satir": [
+			[
+				"ic",
+				"E'si düşük basıyor, R'si kaçıyor. Her makinenin bir el yazısı var. Bu benimki."
+			]
+		]
+	},
+	"d_corba": {
+		"satir": [
+			[
+				"ic",
+				"İki kâse koyuyorum masaya. Biri benim. Biri soğuyor."
+			]
+		]
+	},
+	"d_telefon": {
+		"satir": [
+			[
+				"ic",
+				"Numaramı bilen iki kişi var. Biri Sevda, eski amirim. Öbürü yanlış numara."
+			]
+		]
+	},
+	"d_koli": {
+		"satir": [
+			[
+				"ic",
+				"Yirmi yıl çalıştım. Bir sabah gitmedim. Koliyi kapıya bırakmışlar, zili çalmamışlar."
+			]
+		]
+	},
+	"d_dolap": {
+		"satir": [
+			[
+				"ic",
+				"Kapanmamış dosyalar. Emniyet'te kapananları saklarlardı. Ben öbürlerini aldım."
+			]
+		]
+	},
+	"d_kitaplik": {
+		"satir": [
+			[
+				"ic",
+				"On beş cilt ansiklopedi. Son cilt eksik. Dünya Ş'de bitiyor."
+			]
+		]
+	},
+	"d_gramofon": {
+		"satir": [
+			[
+				"ic",
+				"Elif pazar sabahları bunu çalardı. Ben bulmaca çözerdim, o perdeleri açardı."
+			]
+		]
+	},
+	"d_balik": {
+		"satir": [
+			[
+				"ic",
+				"Hüsnü. Kiranın yarısını o ödüyor. Nasıl kazandığını sormadım, eski meslekten kalma nezaket."
+			]
+		]
+	},
+	"d_ocak": {
+		"satir": [
+			[
+				"ic",
+				"Yalnız bir gözü yanıyor. Belediye öbürlerini mühürledi, 'bir kişilik hane' diye."
+			]
+		]
+	},
+	"d_ayna": {
+		"satir": [
+			[
+				"ic",
+				"Silince altından biri çıktı."
+			]
+		]
+	},
+	"d_ayna_hoh": {
+		"satir": [
+			[
+				"ic",
+				"Buğulanınca ikimiz de rahatladık."
+			]
+		]
+	},
+	"d_radyator": {
+		"satir": [
+			[
+				"ic",
+				"Gece üçte bir kez tıklıyor, sonra soğuyor. Emanet, ısıyı da borçla veriyor."
+			]
+		]
+	},
+	"d_pencere": {
+		"dal": [
+			[
+				"kk_hic",
+				"kk_ilk"
+			],
+			[
+				"kk_yeni",
+				"kk_yine"
+			],
+			[
+				"hava:kar",
+				"d_pencere_kar"
+			]
+		],
+		"satir": [
+			[
+				"ic",
+				"Yağmur. Karşı duvarın karasını aşağıya, aşağının karasını denize taşıyor. Şehir böyle temizleniyor. Yer değiştirerek."
+			]
+		]
+	},
+	"d_pencere_kar": {
+		"satir": [
+			[
+				"ic",
+				"Kar. Bütün ayak izlerini aynı renge boyuyor. Emniyet'teyken bu havadan nefret ederdim."
+			]
+		]
+	},
+	"d_kapi": {
+		"dal": [
+			[
+				"d_ece_icerde",
+				"d_kapi_ece"
+			],
+			[
+				"d_calindi",
+				"d_kapi_ac"
+			]
+		],
+		"satir": [
+			[
+				"ic",
+				"Kapı. Arkasında üç kapı daha, sonra da gökyüzü."
+			]
+		]
+	},
+	"d_kapi_ece": {
+		"satir": [
+			[
+				"ic",
+				"Kapalı. Koridorun soğuğu dışarıda, çocuk içeride. İlk kez doğru taraftalar."
+			]
+		]
+	},
+	"d_kapi_ac": {
+		"satir": [
+			[
+				"ic",
+				"Üç vuruş. Kapının alt yarısından geliyor. Alacaklılar daha yukarıdan vurur."
+			]
+		],
+		"etki": [
+			"olay:d_ece_gir"
+		]
+	},
+	"d_e_kapi": {
+		"satir": [
+			[
+				"ece",
+				"İyi akşamlar. Siz eskimiş polis misiniz?",
+				"urkek"
+			],
+			[
+				"deniz",
+				"Emekliye ayrılmadım. Bir sabah gitmedim."
+			],
+			[
+				"ece",
+				"Annem de öyle dedi. O her sabah gidiyor ama."
+			],
+			[
+				"deniz",
+				"İçeri gel. Koridor soğuk."
+			]
+		]
+	},
+	"d_e_bas": {
+		"satir": [
+			[
+				"ece",
+				"Burası sizin eviniz mi, yoksa burada mı bekliyorsunuz?"
+			],
+			[
+				"deniz",
+				"İkisi aynı kapıya çıkıyor. Otur istersen."
+			],
+			[
+				"ece",
+				"Size ne diyeceğim?"
+			],
+			[
+				"deniz",
+				"{ad}. Önüne bir şey koyma, alışmasın."
+			],
+			[
+				"ece",
+				"Otururdum. Ama oturunca büyükler daha uzun konuşuyor.",
+				"urkek"
+			]
+		],
+		"git": "d_e"
+	},
+	"d_e": {
+		"sec": [
+			{
+				"m": "Annen nerede çalışıyor?",
+				"git": "d_e_anne",
+				"bir": true
+			},
+			{
+				"m": "O kâğıdın altında kim var?",
+				"git": "d_e_kese",
+				"bir": true
+			},
+			{
+				"m": "Bu saatte tek başına nasıl geldin?",
+				"git": "d_e_yol",
+				"bir": true
+			},
+			{
+				"m": "Benden tam olarak ne istiyorsun?",
+				"git": "d_e_is"
+			}
+		]
+	},
+	"d_e_anne": {
+		"satir": [
+			[
+				"ece",
+				"Filtre atölyesinde. Dikiş dikerdi. On dört Kül'de öldü."
+			],
+			[
+				"ece",
+				"Şimdi nerede çalıştığını söylemiyor. Gece çıkıyor. Sabah geliyor. Ayakkabısı hep ıslak.",
+				"urkek"
+			],
+			[
+				"deniz",
+				"Öldüğünü kim söyledi sana?"
+			],
+			[
+				"ece",
+				"Kâğıt. Mühürlüydü. Anneme de okudum. 'Doğrudur' dedi."
+			],
+			[
+				"ic",
+				"Bir tanığın en kötüsü, yalan söylemeyenidir. Soracak bir şey bırakmaz insana."
+			]
+		],
+		"git": "d_e"
+	},
+	"d_e_kese": {
+		"satir": [
+			[
+				"ece",
+				"Ben varım."
+			],
+			[
+				"deniz",
+				"Yüzünü sormuştum."
+			],
+			[
+				"ece",
+				"O rehinde. Doğduğum gün bırakmışlar. Kaç kere sordum, sırada benden önce iki bin yüz varmış."
+			],
+			[
+				"ece",
+				"Annem kâğıda her sabah yenisini çiziyordu. Bunu ben çizdim. Gülmesi biraz büyük oldu.",
+				"kirgin"
+			],
+			[
+				"ic",
+				"Dikişine baktım. Altı düğüm, hepsi sekiz biçiminde. Bir çocuğun eli böyle dikmez."
+			]
+		],
+		"etki": [
+			"not:yuzler"
+		],
+		"git": "d_e"
+	},
+	"d_e_yol": {
+		"satir": [
+			[
+				"ece",
+				"Saydım. Bizim kapıdan buraya bin dört yüz on iki adım. Karanlık olanları iki saydım."
+			],
+			[
+				"deniz",
+				"Baban biliyor mu burada olduğunu?"
+			],
+			[
+				"ece",
+				"Babam 'sus' diyor. Ben de susarak çıktım."
+			],
+			[
+				"ece",
+				"Dönerken yalnız olmam gerekirse söyleyin. Ona göre sayarım.",
+				"kirgin"
+			],
+			[
+				"ic",
+				"Yardım istemedi. Hesap yapıyordu. Bu yaşta öğrenilmemesi gereken bir hesap."
+			]
+		],
+		"git": "d_e"
+	},
+	"d_e_is": {
+		"satir": [
+			[
+				"ece",
+				"Annemi takip edin. Gündüz bizim annemiz. Gece kimin annesi, onu öğrenin."
+			],
+			[
+				"ece",
+				"Param yok. Ama bir düğmem var. Paltosundan düştü. O giderken yetişemedim.",
+				"urkek"
+			],
+			[
+				"ic",
+				"Avucunu açtı. Siyah, dört delikli, sıradan bir düğme. İçinden hâlâ iplik sarkıyordu. İplik ıslaktı."
+			]
+		],
+		"git": "d_e_karar"
+	},
+	"d_e_karar": {
+		"sec": [
+			{
+				"m": "Düğme bende kalsın. Yarın başlıyorum.",
+				"git": "d_e_al"
+			},
+			{
+				"m": "Önce bana doğruyu söyle: Annenden korkuyor musun?",
+				"git": "d_e_kork",
+				"bir": true
+			},
+			{
+				"m": "Bu iş bana göre değil. Seni eve bırakayım.",
+				"git": "d_e_ret"
+			}
+		]
+	},
+	"d_e_kork": {
+		"satir": [
+			[
+				"ece",
+				"Ondan değil.",
+				"urkek"
+			],
+			[
+				"ece",
+				"Bir gün gelmezse, evde bunu ilk benim fark etmemden."
+			],
+			[
+				"ic",
+				"Sandalyenin arkasını tuttum. Tutunacak bir şey aradığımı görmesin diye bekledim."
+			]
+		],
+		"git": "d_e_karar"
+	},
+	"d_e_al": {
+		"satir": [
+			[
+				"deniz",
+				"Düğme bende kalsın. Para istemiyorum. Paltonun yerini bulsun yeter."
+			],
+			[
+				"ece",
+				"Annemi bulunca geri verin. Paltosu üşüyor.",
+				"yumusak"
+			],
+			[
+				"ic",
+				"Masaya koydum. Kâselerin yanına. Uzun zamandır ilk kez, soğuyanlardan biri çorba değildi."
+			]
+		],
+		"etki": [
+			"bayrak:d_ece_soz"
+		]
+	},
+	"d_e_ret": {
+		"satir": [
+			[
+				"deniz",
+				"Ben ölüleri takip etmem. Peşlerinden gidince dönmesi zor oluyor."
+			],
+			[
+				"ece",
+				"Peki. Biraz ısınıp gideyim mi?",
+				"kirgin"
+			],
+			[
+				"ic",
+				"Kızmasını bekledim. Kızsaydı kolay olurdu."
+			]
+		]
+	},
+	"d_e_son": {
+		"dal": [
+			[
+				"d_ece_soz",
+				"d_e_son2"
+			]
+		],
+		"satir": [
+			[
+				"ece",
+				"Balığınız bana bakıyor."
+			],
+			[
+				"deniz",
+				"Kiracı seçiyor. Alınma."
+			],
+			[
+				"ece",
+				"Sizi seçmiş ama. Siz de beni seçebilirsiniz.",
+				"yumusak"
+			]
+		],
+		"etki": [
+			"bayrak:d_e_son_dendi"
+		]
+	},
+	"d_e_son2": {
+		"satir": [
+			[
+				"ece",
+				"Yatağınız duvara çok yakın. Annemin yatağı da öyle. Kaçmasın diye mi?"
+			],
+			[
+				"deniz",
+				"Düşmesin diye."
+			],
+			[
+				"ece",
+				"Düşmüş birine benziyorsunuz.",
+				"yumusak"
+			]
+		],
+		"etki": [
+			"bayrak:d_e_son_dendi"
+		]
+	},
+	"d_e_git": {
+		"dal": [
+			[
+				"d_ece_soz",
+				"d_e_git2"
+			]
+		],
+		"satir": [
+			[
+				"ece",
+				"Isındım. Gideyim.",
+				"kirgin"
+			],
+			[
+				"deniz",
+				"Bu saatte merdiven yalnız çıkıyor. Seni bıraksam beni indirmezler."
+			],
+			[
+				"ece",
+				"Beni indiriyorlar. Duvarda bir çizgi var, borç oradan başlıyor. Boyum yetmiyor."
+			],
+			[
+				"ece",
+				"Karanlık basamakları iki sayarım. Yalnızken öyle yapıyorum.",
+				"kirgin"
+			]
+		]
+	},
+	"d_e_git2": {
+		"satir": [
+			[
+				"ece",
+				"Ben gideyim. Annem dönmeden yatakta olmam lazım."
+			],
+			[
+				"deniz",
+				"Merdiven bu saatte yalnız çıkıyor. Seni bırakırdım, beni indirmezler."
+			],
+			[
+				"ece",
+				"Beni indiriyorlar. Duvarda bir çizgi var, borç oradan başlıyor. Boyum yetmiyor."
+			],
+			[
+				"deniz",
+				"Karanlık basamakları iki say."
+			],
+			[
+				"ece",
+				"Sayarım. Yarısı artık sizin.",
+				"yumusak"
+			]
+		]
+	},
+	"d_koltuk": {
+		"satir": [
+			[
+				"ic",
+				"Bu koltuk eski sahibinin biçimini almış. Oturunca başka birinin yorgunluğuna yerleşiyorum."
+			]
+		]
+	},
+	"d_sandalye": {
+		"satir": [
+			[
+				"ic",
+				"Bir ayağı kısa. Doğru oturursan sallanmıyor. Yirmi yıldır doğru oturmayı öğretiyor."
+			]
+		]
+	},
+	"d_sigara": {
+		"satir": [
+			[
+				"ic",
+				"Doktor bırak dedi. Sonra benden bir tane istedi."
+			]
+		]
+	},
+	"d_sigara_ece": {
+		"satir": [
+			[
+				"ic",
+				"Elim pakete gitti, geri geldi. Çocuğun yüzü kâğıttan. Yanında ateş yakılmaz."
+			]
+		]
+	},
+	"d_kulluk": {
+		"satir": [
+			[
+				"ic",
+				"Dört izmarit, dördü de yarım. Bitirmeyi sevmiyorum."
+			]
+		]
+	},
+	"d_cekmece": {
+		"satir": [
+			[
+				"ic",
+				"Üst çekmece kalem. Alt çekmece, kalemle halledemediklerim."
+			]
+		]
+	},
+	"d_komodin": {
+		"satir": [
+			[
+				"ic",
+				"Reçeteler. Hepsinde aynı şey yazıyor: Uyuyunca geçer. Uyumak için olanı yazmamışlar."
+			]
+		]
+	},
+	"d_perde": {
+		"satir": [
+			[
+				"ic",
+				"Karşı binadan biri her gece bu saatte bana bakıyor. Perdeyi çekince o da çekiyor. Nezaket böyle bir şey."
+			]
+		]
+	},
+	"d_firin": {
+		"satir": [
+			[
+				"ic",
+				"Fırın çalışmıyor. Kapıcı içinde kışlık ayakkabılarını saklıyordu, kira sözleşmesinde yazıyor."
+			]
+		]
+	},
+	"d_tencere": {
+		"satir": [
+			[
+				"ic",
+				"Mercimek. Limonu var. Dibi tutmuş, ona da alıştım."
+			]
+		]
+	},
+	"d_musluk": {
+		"satir": [
+			[
+				"ic",
+				"Su önce kahverengi geliyor, sonra utanıp açılıyor."
+			]
+		]
+	},
+	"d_saat": {
+		"satir": [
+			[
+				"ic",
+				"Yedi dakika geri. Düzeltmedim. Kötü haberler bana yedi dakika geç gelsin."
+			]
+		]
+	},
+	"d_tablo": {
+		"satir": [
+			[
+				"ic",
+				"Ne zaman düzeltsem gece yeniden eğiliyor. Su kendine düz bir yer arıyor."
+			]
+		]
+	},
+	"d_uyku": {
+		"satir": [
+			[
+				"ic",
+				"Uyumadım. Gözlerimi dinlendirdim. İkisi arasındaki farkı ancak sabah olunca anlıyor insan, sabah da olmadı."
+			]
+		]
+	},
+	"d_ans_1": {
+		"satir": [
+			[
+				"ic",
+				"Cilt bir. 'Af: Devletin unutma hakkı. Vatandaşa tanınmamıştır.'"
+			]
+		]
+	},
+	"d_ans_2": {
+		"satir": [
+			[
+				"ic",
+				"Cilt üç. 'Borç: Doğumla başlayan, ölümle el değiştiren bağ.'"
+			]
+		]
+	},
+	"d_ans_3": {
+		"satir": [
+			[
+				"ic",
+				"Cilt beş. 'Dilekçe: Cevabı beklenmeden yazılan mektup türü.' Altına biri kurşun kalemle 'ben bekledim' yazmış."
+			]
+		]
+	},
+	"d_ans_4": {
+		"satir": [
+			[
+				"ic",
+				"Cilt yedi. 'Gölge: Güneşli günlerde vergiye tabi idi. Bkz. Güneş.' Güneş maddesi yırtık."
+			]
+		]
+	},
+	"d_ans_5": {
+		"satir": [
+			[
+				"ic",
+				"Cilt dokuz. 'Kapı: Bir yüzünden giriş, öbür yüzünden ayrılık olan tahta.' Bunu yazan memuru işten atmışlardır."
+			]
+		]
+	},
+	"d_ans_6": {
+		"satir": [
+			[
+				"ic",
+				"Cilt on bir. 'Martı: Eskiden kuştu.'"
+			]
+		]
+	},
+	"d_ans_7": {
+		"satir": [
+			[
+				"ic",
+				"Cilt on üç. 'Pazar: Haftanın yedinci günü. Kaldırılması görüşülmektedir.'"
+			]
+		]
+	},
+	"d_ans_8": {
+		"satir": [
+			[
+				"ic",
+				"Cilt on beş. 'Şüphe: ' Madde burada bitiyor. Ansiklopedi de."
+			]
+		]
+	},
+	"d_rapor": {
+		"satir": [
+			[
+				"ic",
+				"İmzaladım. Doğru mu, bilmiyorum. Bitti, onu biliyorum."
+			]
+		]
+	},
+	"d_plak_durur": {
+		"soru": "Plak yarıda duruyor.",
+		"sec": [
+			{
+				"m": "Devam et",
+				"etki": [
+					"olay:plak_devam"
+				]
+			},
+			{
+				"m": "Baştan başlat",
+				"etki": [
+					"olay:plak_bas"
+				]
+			},
+			{
+				"m": "Plağı değiştir",
+				"git": "d_plak_sec"
+			},
+			{
+				"m": "Vazgeç",
+				"git": ""
+			}
+		]
+	},
+	"d_plak_calar": {
+		"soru": "Plak çalıyor.",
+		"sec": [
+			{
+				"m": "Durdur",
+				"etki": [
+					"olay:plak_sus"
+				]
+			},
+			{
+				"m": "Baştan başlat",
+				"etki": [
+					"olay:plak_bas"
+				]
+			},
+			{
+				"m": "Plağı değiştir",
+				"git": "d_plak_sec"
+			},
+			{
+				"m": "Vazgeç",
+				"git": ""
+			}
+		]
+	},
+	"d_plak_sec": {
+		"soru": "Hangi plak çalsın?",
+		"sec": [
+			{
+				"m": "Rodrigo: Gitar Konçertosu",
+				"etki": [
+					"olay:plak_koy_rodrigo"
+				]
+			},
+			{
+				"m": "Beethoven: Ay Işığı Sonatı",
+				"etki": [
+					"olay:plak_koy_ayisigi"
+				]
+			},
+			{
+				"m": "Candan Erçetin: Yalan",
+				"etki": [
+					"olay:plak_koy_yalan"
+				]
+			},
+			{
+				"m": "Vazgeç",
+				"git": ""
+			}
+		]
+	},
+	"d_evrak": {
+		"soru": "Makineye ne takayım?",
+		"sec": [
+			{
+				"m": "Belediyeye dilekçe yaz.",
+				"git": "d_ev1"
+			},
+			{
+				"m": "Birine çağrı kâğıdı yaz.",
+				"git": "d_ev2"
+			},
+			{
+				"m": "Kapı altına imzasız bir not yaz.",
+				"git": "d_ev3"
+			},
+			{
+				"m": "Kapanış raporunu yaz.",
+				"git": "d_ev4",
+				"kosul": "dava_kapandi"
+			},
+			{
+				"m": "Şimdi değil.",
+				"git": "d_ev0"
+			}
+		]
+	},
+	"d_ev1": {
+		"satir": [
+			[
+				"ic",
+				"Dilekçe. Cevap gelir, çözüm gelmez. Cevap için yazılır zaten."
+			]
+		],
+		"etki": [
+			"olay:d_evrak_dilekce"
+		]
+	},
+	"d_ev2": {
+		"satir": [
+			[
+				"ic",
+				"Çağrı kâğıdı. Yetkim yok. Kâğıt bunu bilmiyor."
+			]
+		],
+		"etki": [
+			"olay:d_evrak_cagri"
+		]
+	},
+	"d_ev3": {
+		"satir": [
+			[
+				"ic",
+				"İmzasız. İnsan en doğru cümleyi adını koymayınca yazıyor."
+			]
+		],
+		"etki": [
+			"olay:d_evrak_not"
+		]
+	},
+	"d_ev4": {
+		"satir": [
+			[
+				"ic",
+				"Kapanış raporu. Bir isim yazacağım ve o isim artık başka türlü okunacak."
+			]
+		],
+		"etki": [
+			"olay:d_evrak_rapor"
+		]
+	},
+	"d_ev0": {
+		"satir": [
+			[
+				"ic",
+				"Tuşların üstüne toz oturmuş. Rahatını bozmadım."
+			]
+		]
+	},
+	"d_cevap": {
+		"satir": [
+			[
+				"ic",
+				"Zarf boş."
+			]
+		]
+	},
+	"d_resim": {
+		"satir": [
+			[
+				"ic",
+				"Elbise dolabını haczettiler. Yerine resmini çizip üç imza aldılar. Teslim eden, teslim alan, çizen."
+			]
+		]
+	},
+	"d_palto": {
+		"satir": [
+			[
+				"ic",
+				"Sağ cepte bir anahtar, iki bilet koçanı. Sol cepte kırık müzik kutusu."
+			]
+		]
+	},
+	"d_ayakkabi": {
+		"satir": [
+			[
+				"ic",
+				"Altına gazete seriyorum. Kar eriyor, haberler ıslanıyor. Sabaha okunacak bir şey kalmıyor, zararı yok."
+			]
+		]
+	},
+	"d_sayac": {
+		"satir": [
+			[
+				"ic",
+				"Kiraya hava dahil değil. Kaç kere soluk aldıysam ay sonunda o kadar ödüyorum."
+			]
+		]
+	},
+	"d_kova": {
+		"satir": [
+			[
+				"ic",
+				"Tavanı üç kez bildirdim. Üst kattakini de haczetmişler, o yüzden akan suyun sahibi yokmuş."
+			]
+		]
+	},
+	"d_mum": {
+		"satir": [
+			[
+				"ic",
+				"Elektrik düşünce diye duruyor. Bazen elektrik düşmeden de yakıyorum. Az ışıkta oda daha dürüst."
+			]
+		]
+	},
+	"d_ilac": {
+		"satir": [
+			[
+				"ic",
+				"Biri uyutuyor, biri uyandırıyor. Aradaki kısmın ilacını sordum, 'O sizde kalsın' dediler."
+			]
+		]
+	},
+	"d_cay": {
+		"satir": [
+			[
+				"ic",
+				"Dünden kalma. Soğuk çay sıcak çaydan sadıktır, bekler."
+			]
+		]
+	},
+	"d_sepet": {
+		"satir": [
+			[
+				"ic",
+				"'Sayın yetkili' diye başlıyor. Öbürü de öyle. Hepsi orada bitiyor."
+			]
+		]
+	},
+	"d_fotr": {
+		"satir": [
+			[
+				"ic",
+				"Emniyet'ten kalma tek alışkanlığım. Şapkalı adam soru sorunca insanlar cevabı kendilerinden bekleniyor sanıyor."
+			]
+		]
+	},
+	"d_ekmek": {
+		"satir": [
+			[
+				"ic",
+				"Tıklatınca içeriden ses geliyor. Biri 'müsait değil' der gibi. Çorbaya batırınca yumuşuyor, ben de öyle."
+			]
+		]
+	},
+	"d_uc": {
+		"satir": [
+			[
+				"ic",
+				"Saat üç. Siren çaldı, borçluları topluyorlar."
+			]
+		]
+	},
+	"d_foto_kiyi": {
+		"satir": [
+			[
+				"ic",
+				"Emanet'in Hatıra Plajı. Deniz boyaydı, güneş saati dört soluğa kiralık bir lamba. Defne bunu biliyordu, yine de gözlerini kıstı."
+			]
+		]
+	},
+	"d_foto_omuz": {
+		"satir": [
+			[
+				"ic",
+				"Sağ omzum hâlâ ağrıyor. Geçsin istemiyorum."
+			]
+		]
+	},
+	"d_foto_iskele": {
+		"satir": [
+			[
+				"ic",
+				"Süremiz bitmişti, kalkmadık. Görevli lambayı söndürmeye gelmiş, kıyamamış, onun yerine bunu çekmiş."
+			]
+		]
+	},
+	"d_buzdolabi": {
+		"satir": [
+			[
+				"ic",
+				"Üç kişilik alışveriş yapıyorum hâlâ. Elim alışmış, söz geçiremiyorum."
+			]
+		]
+	},
+	"d_kavanoz": {
+		"satir": [
+			[
+				"ic",
+				"Defne'nin nefesi. 'Baba, sana lazım olur' diye üflemiş, kapağını Elif'e bağlatmış. Hava bu kadar pahalıyken."
+			]
+		]
+	},
+	"d_bira": {
+		"satir": [
+			[
+				"ic",
+				"Kubbe Birası. Etiketinde 'resmî teselli' yazıyor. Kişi başı günde bir şişeye kadar teselli bulmak serbest."
+			]
+		]
+	},
+	"d_bira_son": {
+		"satir": [
+			[
+				"ic",
+				"Bu haftanın tesellisi bitti. Şişeler duvarın dibinde sıraya girmiş, ifade verecek gibi duruyorlar."
+			]
+		]
+	},
+	"d_gazoz": {
+		"satir": [
+			[
+				"ic",
+				"Defne kabarcıkları sayardı. Kırkta uyurdu."
+			]
+		]
+	},
+	"d_sarap": {
+		"satir": [
+			[
+				"ic",
+				"Son Yaz. Yaz haczedilmeden önceki son bağbozumu. Elif'le açacaktık, güzel bir gün bekliyorduk."
+			]
+		]
+	},
+	"d_raki": {
+		"satir": [
+			[
+				"ic",
+				"Yalnız içilmez. Şişenin arkasında yazıyor, cezası da altında."
+			]
+		]
+	},
+	"d_peynir": {
+		"satir": [
+			[
+				"ic",
+				"Elif ince keserdi, ışık geçsin diye. Ben kalın kesiyorum. Işık zaten yok."
+			]
+		]
+	},
+	"d_sucuk": {
+		"satir": [
+			[
+				"ic",
+				"Pazar sabahının kokusu. Bugün pazar değil. Sucuk bunu bilmiyor, söylemedim."
+			]
+		]
+	},
+	"d_zeytin": {
+		"satir": [
+			[
+				"ic",
+				"Defne çekirdekleri saksıya dikerdi. Hiçbiri çıkmadı. Her sabah günaydın derdi yine de."
+			]
+		]
+	},
+	"k_32": {
+		"satir": [
+			[
+				"ic",
+				"Üç kere çaldım. İçeriden üç kere çaldılar."
+			]
+		]
+	},
+	"k_33": {
+		"satir": [
+			[
+				"ic",
+				"Otuz üç numara evde olduğunu öksürerek söylüyor. Kelime harcamıyor."
+			]
+		]
+	},
+	"k_34": {
+		"satir": [
+			[
+				"ic",
+				"Otuz dört hep aralık durur. İçeriden kimse çıkmaz, içeriye kimse girmez."
+			],
+			[
+				"kapi",
+				"Zincir takılı. Kusura bakmayın, tanışamıyoruz.",
+				"urkek"
+			],
+			[
+				"deniz",
+				"Üç yıldır komşuyuz."
+			],
+			[
+				"kapi",
+				"Evet. Çok yakınız. Dört santim."
+			],
+			[
+				"deniz",
+				"Panoda beş yazıyor."
+			],
+			[
+				"kapi",
+				"Soğukta genişliyorum. Lütfen bunu kimseye söylemeyin.",
+				"urkek"
+			]
+		]
+	},
+	"wb_dolu": {
+		"satir": [
+			[
+				"ic",
+				"Çaldım. İçerisi daha da sessizleşti. Bunun mümkün olduğunu bilmiyordum."
+			]
+		]
+	},
+	"wb_iskemle": {
+		"satir": [
+			[
+				"ic",
+				"Üçüncü bölmede klozet yok, sandalye var. Bekleme yeri sayılıyor."
+			]
+		]
+	},
+	"wb_klozet": {
+		"satir": [
+			[
+				"ic",
+				"Sırrın çatlağı Kül Şehri'nin haritasına benziyor. Kıyı doğru yerde."
+			]
+		]
+	},
+	"wb_sifon": {
+		"satir": [
+			[
+				"ic",
+				"Zinciri çektim. Bütün bina yutkundu."
+			]
+		]
+	},
+	"wb_musluk": {
+		"satir": [
+			[
+				"ic",
+				"Önce pas aktı, sonra su. Su da kendinden pek emin değil."
+			]
+		]
+	},
+	"wb_musluk_olu": {
+		"satir": [
+			[
+				"ic",
+				"Bu musluktan su gelmiyor. İç çekiyor."
+			]
+		]
+	},
+	"wb_ayna": {
+		"satir": [
+			[
+				"ic",
+				"Duvara üç ayna takmışlar. Biri gitmiş, biri çatlamış. Ortadaki bakanlara dayanmış."
+			]
+		]
+	},
+	"wb_dus": {
+		"satir": [
+			[
+				"ic",
+				"Kazan bir süre düşündü, sonra ısınmaya karar verdi."
+			]
+		]
+	},
+	"wb_perde": {
+		"satir": [
+			[
+				"ic",
+				"Perdenin küfü muntazam yürümüş. Karışan olmayınca desen tutturmuş."
+			]
+		]
+	},
+	"wb_kazan": {
+		"satir": [
+			[
+				"ic",
+				"Kazan herkesten önce uyanır. Binada sıcak kalan tek gövde bu."
+			]
+		]
+	},
+	"k_orulu": {
+		"satir": [
+			[
+				"ic",
+				"Burada biri otururdu. Önce onu kaybettiler, sonra kapısını."
+			]
+		]
+	},
+	"k_kardan": {
+		"satir": [
+			[
+				"ic",
+				"Kardan kiracı. Tavan delinince içeri yağdı, bir daha çıkmadı. Kontratı bahara kadar."
+			]
+		]
+	},
+	"k_nobet": {
+		"satir": [
+			[
+				"ic",
+				"Rauf Bey'in nöbet yeri. Otuz yıl radyoda hava raporu okudu. Tahminleri tutmaya başlayınca işten attılar."
+			]
+		]
+	},
+	"k_radyo": {
+		"satir": [
+			[
+				"ic",
+				"Hava raporu kuşağı. Rauf Bey'den sonra yerine cızırtıyı aldılar. O hiç yanılmadı."
+			]
+		]
+	},
+	"k_kova": {
+		"satir": [
+			[
+				"ic",
+				"Kovaları nöbetleşe döküyoruz. Sıra kimde diye sormuyoruz, dolan kendini belli ediyor."
+			]
+		]
+	},
+	"k_ters": {
+		"satir": [
+			[
+				"ic",
+				"Kova bitince şemsiyeleri tersine astılar. Yağmuru dışarıda tutmak için yapılmış bir şey, içeride biriktiriyor onu."
+			]
+		]
+	},
+	"k_merdiven": {
+		"satir": [
+			[
+				"ic",
+				"İniş hacizli. Gece yarısından altıya kadar basamaklar yalnız çıkmaya yarıyor."
+			]
+		]
+	},
+	"k_ust": {
+		"satir": [
+			[
+				"ic",
+				"Tahtaların arkasında ev yok, kar var. Yine de geceleri birinin indiğini duyuyorum. Sonuna kadar inmiyor."
+			]
+		]
+	},
+	"k_cagir": {
+		"satir": [
+			[
+				"ic",
+				"Düğmeye bastım, aşağıda bir şey iç çekti. Motor o."
+			]
+		]
+	},
+	"k_asansor": {
+		"satir": [
+			[
+				"ic",
+				"İbre aşağı doğru bir niyetlendi, vazgeçti. İnmeyi o da bizim gibi erteliyor."
+			]
+		]
+	},
+	"d_karanlik": {
+		"satir": [
+			[
+				"ic",
+				"Karanlık umursamadı. Ana anahtar kapının yanında."
+			]
+		]
+	},
+	"k_asn_kafes": {
+		"satir": [
+			[
+				"ic",
+				"Kafes açıkken kıpırdamaz. Binada kurala uyan tek şey bu."
+			]
+		]
+	},
+	"k_asn_ayna": {
+		"satir": [
+			[
+				"ic",
+				"Sırrı dökülmüş. Yüzümün yarısı üçüncü katta kaldı, öbür yarısı hangi kattaysa orada."
+			]
+		]
+	},
+	"k_asn_uc": {
+		"satir": [
+			[
+				"ic",
+				"Üçüncü kattayız zaten. Asansör yine de düşündü."
+			]
+		]
+	},
+	"k_asn_imdat": {
+		"satir": [
+			[
+				"ic",
+				"Zil uzun uzun çaldı. Aşağıdan biri \"Biz de!\" diye bağırdı."
+			]
+		]
+	},
+	"kk_ilk": {
+		"satir": [
+			[
+				"ic",
+				"Karşı cama bir kâğıt yapıştırılmış. Buradan yalnız beyazı okunuyor."
+			]
+		]
+	},
+	"kk_yine": {
+		"satir": [
+			[
+				"ic",
+				"Kâğıdı değiştirmiş. Köşelerini yine dört parmakla bastırmış."
+			]
+		]
+	},
+	"kk_gor": {
+		"satir": [
+			[
+				"ic",
+				"Kâğıtla kalem denizlikte. Büyük yazmak lazım, araya sokak giriyor."
+			]
+		]
+	},
+	"kk_tanik": {
+		"satir": [
+			[
+				"ic",
+				"Tanıklık istiyor. Bizde tanığın sandalyesi sanığınkinden sertti."
+			]
+		]
+	},
+	"kk_ad": {
+		"satir": [
+			[
+				"ic",
+				"Adımı istiyor. Verirsem karşı camda günlerce asılı kalır."
+			]
+		]
+	},
+	"kk_kim": {
+		"satir": [
+			[
+				"ic",
+				"Fanusa döndüm. Hüsnü arkasını döndü."
+			]
+		]
+	},
+	"kk_sayim": {
+		"satir": [
+			[
+				"ic",
+				"Perdemi kapatmayacakmışım. Bugüne dek benden istenen en hafif iş."
+			]
+		]
+	},
+	"kk_silindi": {
+		"satir": [
+			[
+				"ic",
+				"Boş camda da asılı duruyor kâğıt. Demek karşıya hâlâ bir şey yazılabiliyor."
+			]
+		]
+	},
+	"kk_dondu": {
+		"satir": [
+			[
+				"ic",
+				"Geri gelmiş. Tek kâğıtla. Dilekçe verseydim üç ay sürerdi, o da reddedilirdi."
+			]
+		]
+	},
+	"kk_kaldi": {
+		"satir": [
+			[
+				"ic",
+				"Bir yıl. Kaldırdığım en hafif yük bir perdeydi, onu da kaldırmadım, yerinde bıraktım."
+			]
+		]
+	},
+	"st_ilk": {
+		"satir": [
+			[
+				"ic",
+				"Kâğıt asılan katın bir altında ışık yandı. Biri elinde iki tabakla geçti."
+			]
+		]
+	},
+	"st_durbun": {
+		"satir": [
+			[
+				"ic",
+				"Benim masada da iki kâse var. Onunki de bana bakınca bunu görüyordur."
+			]
+		]
+	},
+	"st_yudum": {
+		"satir": [
+			[
+				"ic",
+				"Ben yutkunurken karşıda bir kaşık havada kaldı."
+			]
+		]
+	},
+	"st_inen": {
+		"satir": [
+			[
+				"ic",
+				"Boş yerin çorbası azalmış. Benim içtiğim kadar."
+			]
+		]
+	},
+	"st_bekler": {
+		"satir": [
+			[
+				"ic",
+				"Sofrayı kurmuş, başlamıyor. Kaşık elinde, yüzü bu pencerede."
+			]
+		]
+	},
+	"st_selam": {
+		"satir": [
+			[
+				"ic",
+				"İkinci tabağın dibi göründü. Kaşığını kaldırdı, bana doğru."
+			]
+		]
+	},
+	"st_yer": {
+		"satir": [
+			[
+				"ic",
+				"Bu gece boş sandalyeye kendi oturmuş. Kendi yeri boş, tabağı dolu."
+			]
+		]
+	},
+	"st_kase": {
+		"satir": [
+			[
+				"ic",
+				"İkinci kâse boş. Bu masada iki kişilik koyarım, bir kişilik içerim."
+			]
+		]
+	},
+	"b1_11": {
+		"satir": [
+			[
+				"kapi11",
+				"Buyurun, uyuyorum."
+			],
+			[
+				"deniz",
+				"Konuşuyorsunuz."
+			],
+			[
+				"kapi11",
+				"Uykumda konuşurum. Uyanıkken pek çekingenim."
+			],
+			[
+				"deniz",
+				"Rahatsız etmeyeyim."
+			],
+			[
+				"kapi11",
+				"Edemezsiniz. Sabaha hatırlamam."
+			]
+		]
+	},
+	"b1_12": {
+		"satir": [
+			[
+				"kapi12",
+				"Hafif vurun, lütfen."
+			],
+			[
+				"deniz",
+				"Hiç ses çıkmadı."
+			],
+			[
+				"kapi12",
+				"Biliyorum, çok hoştu. Bir daha vurur musunuz?"
+			]
+		]
+	},
+	"b1_13": {
+		"satir": [
+			[
+				"kapi13",
+				"Gürültüden mi geldiniz, sessizlikten mi?"
+			],
+			[
+				"deniz",
+				"Hangisinin sırası daha kısa?"
+			],
+			[
+				"kapi13",
+				"Sessizliğin. Şikâyet eden çok oldu ama kimse duymadı."
+			]
+		]
+	}
+}

@@ -1,0 +1,219 @@
+{
+	"turler": {
+		"dilekce": {
+			"baslik": [
+				"   BELEDİYE YÜKSEK MAKAMINA",
+				"Dileyen: {ad} Aral",
+				""
+			]
+		},
+		"cagri": {
+			"baslik": [
+				"         ÇAĞRI KÂĞIDI",
+				"",
+				"Aşağıda adı yazılı kişi, yazılı",
+				"sebeple beklenmektedir.",
+				""
+			]
+		},
+		"not": {
+			"baslik": []
+		},
+		"rapor": {
+			"baslik": [
+				"        KAPANIŞ RAPORU",
+				"",
+				"Yazan: {ad} Aral",
+				"Sorumlu kişi ve sebebi:",
+				""
+			]
+		}
+	},
+	"cevaplar": [
+		{
+			"tur": [
+				"dilekce"
+			],
+			"konu": [],
+			"cevap": [
+				"'Dilekçeniz haklı bulunmuş, bu yüzden reddedilmiştir. Haksız olanlar için ayrı gişe açılacaktır.'",
+				"Haklı olduğumu yazıyla bildirdiler. Çerçeveletsem yeri."
+			]
+		},
+		{
+			"tur": [
+				"dilekce"
+			],
+			"konu": [],
+			"cevap": [
+				"'Başvurunuz sıraya alınmıştır. Sıranız gelince siz de alınacaksınız.'",
+				"İkinci cümleyi iki kez okudum."
+			]
+		},
+		{
+			"tur": [
+				"dilekce"
+			],
+			"konu": [],
+			"cevap": [
+				"'Dilekçenizi okuyan memur duygulanmış, izne ayrılmıştır. Yerine bakan yoktur.'",
+				"Yirmi yıl memurluk yaptım. Bir kez izne ayrıldım. Hâlâ dönmedim."
+			]
+		},
+		{
+			"tur": [
+				"dilekce"
+			],
+			"konu": [
+				"soğuk",
+				"ısı",
+				"kalorifer",
+				"kömür",
+				"üşü"
+			],
+			"cevap": [
+				"'Üşüdüğünüz kayda geçmiştir. Kayıt odası sıcaktır, kaydınız rahattır.'",
+				"Hiç değilse adım ısınıyor."
+			]
+		},
+		{
+			"tur": [
+				"dilekce"
+			],
+			"konu": [
+				"kira",
+				"borç",
+				"para",
+				"maaş"
+			],
+			"cevap": [
+				"'Borcunuz bulunmadığına dair belge için borcunuza elli soluk eklenmiştir.'",
+				"Temize çıkmak burada pahalı."
+			]
+		},
+		{
+			"tur": [
+				"dilekce"
+			],
+			"konu": [
+				"ece",
+				"anne",
+				"ölü",
+				"ölüm"
+			],
+			"cevap": [
+				"'Ölülerin gece çalışması mevzuata uygundur. Gündüz çalışmaları için izin gerekir.'",
+				"Yasaklamamışlar, düzenlemişler. Demek ki haberleri var."
+			]
+		},
+		{
+			"tur": [
+				"dilekce"
+			],
+			"konu": [
+				"su",
+				"musluk",
+				"yağmur",
+				"kar"
+			],
+			"cevap": [
+				"'Suyunuzun rengi hakkındaki görüşünüz alınmıştır. Renk aynen kalacaktır.'",
+				"Görüşümü almışlar. Geri vermezler artık."
+			]
+		},
+		{
+			"tur": [
+				"dilekce"
+			],
+			"konu": [
+				"balık",
+				"hüsnü"
+			],
+			"cevap": [
+				"'Hüsnü Bey'in kaydı incelenmiştir. Kendisi hanenin reisi görünmektedir.'",
+				"Fanusa baktım. O bana daha önce baktı."
+			]
+		},
+		{
+			"tur": [
+				"cagri"
+			],
+			"konu": [],
+			"cevap": [
+				"Çağırdığım kişi cevap yazmış: 'Geldim. Kapıda durdum. İçeriden daktilo sesi geliyordu, meşgul sandım.'",
+				"Bu gece kapıyı hiç dinlemedim."
+			]
+		},
+		{
+			"tur": [
+				"cagri"
+			],
+			"konu": [],
+			"cevap": [
+				"Kâğıt olduğu gibi geri gelmiş. Altına bir satır eklenmiş: 'Bu kişi beklemekten vazgeçmenizi beklemektedir.'",
+				"İkimiz de sabırlıyız. Tanışsak anlaşırdık."
+			]
+		},
+		{
+			"tur": [
+				"cagri"
+			],
+			"konu": [
+				"ece",
+				"anne"
+			],
+			"cevap": [
+				"'Adı yazılı kişi ölüdür. Ölüler gündüz çağrılmaz.' Damgalı.",
+				"Gündüz çağrılmaz. Gece için bir şey dememişler."
+			]
+		},
+		{
+			"tur": [
+				"cagri"
+			],
+			"konu": [
+				"sevda",
+				"amir"
+			],
+			"cevap": [
+				"Sevda'nın el yazısı: 'Beni resmî kâğıtla çağırma. Telefonun var. Dakikası dokuzsa susarak konuşuruz.'",
+				"Yirmi yıl da öyle konuştuk."
+			]
+		},
+		{
+			"tur": [
+				"not"
+			],
+			"konu": [],
+			"cevap": [
+				"Aynı kâğıdın arkasına yazmışlar, onlar da imzasız: 'Kimsiniz?'",
+				"Güzel soru. Cevabı imza gerektiriyor."
+			]
+		},
+		{
+			"tur": [
+				"not"
+			],
+			"konu": [],
+			"cevap": [
+				"'Notunuzu aldık. Yanlış kapıya atmışsınız. Yine de üzüldük.'",
+				"Bu şehirde teselli hep yanlış adresten geliyor."
+			]
+		},
+		{
+			"tur": [
+				"not"
+			],
+			"konu": [
+				"bak",
+				"gör",
+				"izli",
+				"biliyorum"
+			],
+			"cevap": [
+				"'Biz de sizi görüyoruz. Perdeyi çekerseniz üşümezsiniz.'",
+				"Karşı pencereye baktım. Işık söndü. Kibar insanlar."
+			]
+		}
+	]
+}

@@ -1,0 +1,637 @@
+{
+ "kartlar": [
+  {
+   "ad": "VEHBİ",
+   "no": "2204",
+   "ilk": 1,
+   "son": 21,
+   "vardiya": "Gündüz",
+   "tezgah": "kazan",
+   "vefat": 9
+  },
+  {
+   "ad": "NUR",
+   "no": "6402-B",
+   "ilk": 17,
+   "son": 21,
+   "vardiya": "03:00",
+   "tezgah": "22",
+   "vefat": 0
+  },
+  {
+   "ad": "HATİCE",
+   "no": "7718",
+   "ilk": 3,
+   "son": 21,
+   "vardiya": "Gündüz",
+   "tezgah": "18",
+   "vefat": 0
+  },
+  {
+   "ad": "SEMA",
+   "no": "7179",
+   "ilk": 1,
+   "son": 12,
+   "vardiya": "Gündüz",
+   "tezgah": "9",
+   "vefat": 12
+  },
+  {
+   "ad": "CEMAL",
+   "no": "5531",
+   "ilk": 2,
+   "son": 10,
+   "vardiya": "Akşam",
+   "tezgah": "14",
+   "vefat": 10
+  },
+  {
+   "ad": "SÜPÜRGE",
+   "no": "0001",
+   "ilk": 1,
+   "son": 21,
+   "vardiya": "Hepsi",
+   "tezgah": "yok",
+   "vefat": 0
+  },
+  {
+   "ad": "NUR",
+   "no": "7179-B",
+   "ilk": 13,
+   "son": 21,
+   "vardiya": "03:00",
+   "tezgah": "21",
+   "vefat": 0
+  },
+  {
+   "ad": "ŞÜKRAN",
+   "no": "3310",
+   "ilk": 4,
+   "son": 21,
+   "vardiya": "Akşam",
+   "tezgah": "11",
+   "vefat": 0
+  },
+  {
+   "ad": "İDRİS",
+   "no": "4417",
+   "ilk": 1,
+   "son": 20,
+   "vardiya": "Gündüz",
+   "tezgah": "3",
+   "vefat": 0
+  },
+  {
+   "ad": "HAYRİYE",
+   "no": "6402",
+   "ilk": 1,
+   "son": 16,
+   "vardiya": "Gündüz",
+   "tezgah": "22",
+   "vefat": 16
+  },
+  {
+   "ad": "MELEK",
+   "no": "7720",
+   "ilk": 5,
+   "son": 21,
+   "vardiya": "Gündüz",
+   "tezgah": "20",
+   "vefat": 0
+  },
+  {
+   "ad": "RECEP",
+   "no": "1190",
+   "ilk": 1,
+   "son": 21,
+   "vardiya": "Akşam",
+   "tezgah": "kazan",
+   "vefat": 0
+  },
+  {
+   "ad": "SEMA",
+   "no": "7719",
+   "ilk": 1,
+   "son": 14,
+   "vardiya": "Gündüz",
+   "tezgah": "19",
+   "vefat": 14
+  },
+  {
+   "ad": "NURİYE",
+   "no": "7791",
+   "ilk": 15,
+   "son": 21,
+   "vardiya": "Akşam",
+   "tezgah": "17",
+   "vefat": 0
+  },
+  {
+   "ad": "NUR",
+   "no": "5531-B",
+   "ilk": 11,
+   "son": 21,
+   "vardiya": "03:00",
+   "tezgah": "20",
+   "vefat": 0
+  },
+  {
+   "ad": "FAZIL",
+   "no": "2840",
+   "ilk": 2,
+   "son": 15,
+   "vardiya": "Gündüz",
+   "tezgah": "6",
+   "vefat": 15
+  },
+  {
+   "ad": "SELMA",
+   "no": "7717",
+   "ilk": 1,
+   "son": 21,
+   "vardiya": "Gündüz",
+   "tezgah": "16",
+   "vefat": 0
+  },
+  {
+   "ad": "OSMAN",
+   "no": "9026",
+   "ilk": 8,
+   "son": 21,
+   "vardiya": "Akşam",
+   "tezgah": "4",
+   "vefat": 0
+  },
+  {
+   "ad": "ZEHRA",
+   "no": "4418",
+   "ilk": 1,
+   "son": 21,
+   "vardiya": "Gündüz",
+   "tezgah": "5",
+   "vefat": 0
+  },
+  {
+   "ad": "NUR",
+   "no": "7719-B",
+   "ilk": 15,
+   "son": 21,
+   "vardiya": "03:00",
+   "tezgah": "19",
+   "vefat": 0
+  },
+  {
+   "ad": "DAVUT",
+   "no": "6620",
+   "ilk": 3,
+   "son": 14,
+   "vardiya": "Akşam",
+   "tezgah": "12",
+   "vefat": 14
+  },
+  {
+   "ad": "AYSEL",
+   "no": "5513",
+   "ilk": 1,
+   "son": 21,
+   "vardiya": "Gündüz",
+   "tezgah": "15",
+   "vefat": 0
+  },
+  {
+   "ad": "KENAN",
+   "no": "8301",
+   "ilk": 15,
+   "son": 21,
+   "vardiya": "Gündüz",
+   "tezgah": "6",
+   "vefat": 0
+  },
+  {
+   "ad": "SEMRA",
+   "no": "7791-B",
+   "ilk": 6,
+   "son": 21,
+   "vardiya": "Akşam",
+   "tezgah": "2",
+   "vefat": 0
+  },
+  {
+   "ad": "İSMET",
+   "no": "2207",
+   "ilk": 1,
+   "son": 19,
+   "vardiya": "Gündüz",
+   "tezgah": "13",
+   "vefat": 0
+  },
+  {
+   "ad": "NERİMAN",
+   "no": "7197",
+   "ilk": 10,
+   "son": 21,
+   "vardiya": "Akşam",
+   "tezgah": "10",
+   "vefat": 0
+  },
+  {
+   "ad": "BEKİR",
+   "no": "3012",
+   "ilk": 1,
+   "son": 21,
+   "vardiya": "Gündüz",
+   "tezgah": "1",
+   "vefat": 0
+  },
+  {
+   "ad": "HALİME",
+   "no": "6042",
+   "ilk": 2,
+   "son": 18,
+   "vardiya": "Akşam",
+   "tezgah": "8",
+   "vefat": 18
+  }
+ ],
+ "sayfalar": [
+  {
+   "baslik": "I. KÂĞIT ÜSTÜNDEKİ ÖLÜM",
+   "alt": "Kim, hangi gün, hangi saatte öldü yazıldı?",
+   "satir": [
+    [
+     "Öldü yazılan kişi",
+     "Sema"
+    ],
+    [
+     "Sicil numarası",
+     "7719"
+    ],
+    [
+     "Belgeye göre öldüğü gün",
+     "14 Kül"
+    ],
+    [
+     "Öleceğine karar verilen gün",
+     "13 Kül"
+    ],
+    [
+     "Kazanın olduğu saat",
+     "14.10"
+    ],
+    [
+     "Tutanağın yazıldığı saat",
+     "14.05"
+    ],
+    [
+     "Tutanağı yazan",
+     "Rıza Usta"
+    ]
+   ]
+  },
+  {
+   "baslik": "II. DEVİR",
+   "alt": "Bir insan nereye kaldırılır?",
+   "satir": [
+    [
+     "Devri imzalayan",
+     "Kadir"
+    ],
+    [
+     "Karşılığında borcu silinen",
+     "Ece"
+    ],
+    [
+     "Silinen borç",
+     "41.300 soluk"
+    ],
+    [
+     "Hatıraları temizleyen",
+     "Dr. N. Soylu"
+    ],
+    [
+     "Şimdiki adı",
+     "Nur"
+    ],
+    [
+     "Şimdiki sicili",
+     "7719-B"
+    ],
+    [
+     "İşe yeniden başladığı gün",
+     "15 Kül"
+    ],
+    [
+     "Oturduğu tezgâh",
+     "19"
+    ]
+   ]
+  },
+  {
+   "baslik": "III. SEBEP",
+   "alt": "Neden o?",
+   "satir": [
+    [
+     "Fark ettiği şey",
+     "Bozuk filtreler"
+    ],
+    [
+     "Kaç kez bildirdi",
+     "Üç"
+    ],
+    [
+     "Sonra yazacağını söylediği yer",
+     "Arşiv"
+    ],
+    [
+     "Filtreler yüzünden boğulanlar",
+     "312"
+    ],
+    [
+     "Boğulanların semti",
+     "Dip"
+    ],
+    [
+     "İki adın tek el olduğunu gösteren",
+     "Sekiz düğümü"
+    ]
+   ]
+  }
+ ],
+ "suclu": [
+  [
+   "Kadir",
+   "kadir"
+  ],
+  [
+   "Rıza",
+   "riza"
+  ],
+  [
+   "Selim",
+   "selim"
+  ],
+  [
+   "Emanet",
+   "emanet"
+  ],
+  [
+   "Hepimiz",
+   "hepsi"
+  ]
+ ],
+ "turler": {
+  "kisi": "KİŞİLER",
+  "gun": "GÜNLER",
+  "saat": "SAATLER",
+  "sayi": "SAYILAR",
+  "yer": "YERLER",
+  "sey": "ŞEYLER"
+ },
+ "kelimeler": [
+  [
+   "Sema",
+   "kisi",
+   "not:ece"
+  ],
+  [
+   "Ece",
+   "kisi",
+   "not:ece"
+  ],
+  [
+   "Kadir",
+   "kisi",
+   "kadir_tanis"
+  ],
+  [
+   "Vehbi",
+   "kisi",
+   "not:kart"
+  ],
+  [
+   "Nur",
+   "kisi",
+   "not:kart"
+  ],
+  [
+   "Rıza Usta",
+   "kisi",
+   "riza_tanis"
+  ],
+  [
+   "Çorbacı Nuri",
+   "kisi",
+   "nuri_konustu"
+  ],
+  [
+   "Selim",
+   "kisi",
+   "selim_tanis"
+  ],
+  [
+   "Dr. N. Soylu",
+   "kisi",
+   "var:belge"
+  ],
+  [
+   "12 Kül",
+   "gun",
+   "not:kart"
+  ],
+  [
+   "13 Kül",
+   "gun",
+   "var:makbuz"
+  ],
+  [
+   "14 Kül",
+   "gun",
+   "not:ece"
+  ],
+  [
+   "15 Kül",
+   "gun",
+   "not:kart"
+  ],
+  [
+   "19 Kül",
+   "gun",
+   "var:filtre"
+  ],
+  [
+   "14.05",
+   "saat",
+   "not:saatler"
+  ],
+  [
+   "14.10",
+   "saat",
+   "not:saatler"
+  ],
+  [
+   "03:00",
+   "saat",
+   "not:kart"
+  ],
+  [
+   "7719",
+   "sayi",
+   [
+    "|",
+    "not:numara",
+    "not:kart"
+   ]
+  ],
+  [
+   "7179",
+   "sayi",
+   "not:kart"
+  ],
+  [
+   "7719-B",
+   "sayi",
+   "not:kart"
+  ],
+  [
+   "7179-B",
+   "sayi",
+   "not:kart"
+  ],
+  [
+   "19",
+   "sayi",
+   "not:kart"
+  ],
+  [
+   "22",
+   "sayi",
+   "not:kart"
+  ],
+  [
+   "41.300 soluk",
+   "sayi",
+   "var:makbuz"
+  ],
+  [
+   "312",
+   "sayi",
+   [
+    "|",
+    "not:sikayet",
+    "not:bozuk312"
+   ]
+  ],
+  [
+   "Üç",
+   "sayi",
+   [
+    "|",
+    "not:sikayet",
+    "var:rapor"
+   ]
+  ],
+  [
+   "Dip",
+   "yer",
+   [
+    "|",
+    "not:sikayet",
+    "not:bozuk312"
+   ]
+  ],
+  [
+   "Arşiv",
+   "yer",
+   [
+    "|",
+    "not:sikayet",
+    "var:rapor"
+   ]
+  ],
+  [
+   "Klinik",
+   "yer",
+   "klinik_acik"
+  ],
+  [
+   "Atölye",
+   "yer",
+   "atolye_acik"
+  ],
+  [
+   "Bozuk filtreler",
+   "sey",
+   [
+    "|",
+    "not:bozuk",
+    "not:sikayet",
+    "var:rapor"
+   ]
+  ],
+  [
+   "Sekiz düğümü",
+   "sey",
+   "var:kese"
+  ],
+  [
+   "Ninni",
+   "sey",
+   "not:ninni"
+  ],
+  [
+   "Doğum borcu",
+   "sey",
+   "not:yuzler"
+  ]
+ ],
+ "dolap": {
+  "gun": 13,
+  "sicil": "7719"
+ },
+ "yapboz": {
+  "asil": [
+   "EMANET A.Ş.   KLİNİK ARŞİVİ",
+   "FORM 19-K",
+   "GEÇİCİ VEFAT BİLDİRİMİ",
+   "",
+   "Vefat eden: SEMA",
+   "Mesleği: filtre dikişçisi",
+   "Sicil: 7719",
+   "",
+   "Vefat tarihi: 14 Kül",
+   "Vefat sebebi: 14 Kül'de",
+   "belirlenecektir.",
+   "Düzenlenme tarihi: 13 KÜL",
+   "",
+   "DEVİR",
+   "Yeni ad: NUR",
+   "Sicil: 7719-B    Tezgâh: 19",
+   "Vardiya: 03:00",
+   "Yüz: satılmıştır.",
+   "Hatıra: Dr. N. Soylu",
+   "gözetiminde temizlenmiştir."
+  ],
+  "yabanci": [
+   "EMANET A.Ş.   KLİNİK ARŞİVİ",
+   "FORM 7-C",
+   "MOBİLYA HACİZ TUTANAĞI",
+   "",
+   "Borçlu: VEHBİ",
+   "Mesleği: iki kez emekli",
+   "Sicil: 2204",
+   "",
+   "Haciz tarihi: 9 Kül",
+   "Haciz sebebi: borçlunun",
+   "oturmaya devam etmesi.",
+   "Düzenlenme tarihi: 8 KÜL",
+   "",
+   "LİSTE",
+   "Koltuk: 1 adet",
+   "Kol dayama yeri: 2 adet",
+   "Oturma izi: 1 adet",
+   "Yay: gıcırtısıyla birlikte",
+   "Teslim alan: SELİM",
+   "İtiraz süresi: dün dolmuştur."
+  ]
+ }
+}

@@ -1,0 +1,1270 @@
+{
+	"bl_ilk": {
+		"satir": [
+			[
+				"takunyali",
+				"Dolu.",
+				"urkek"
+			],
+			[
+				"deniz",
+				"Üç gündür dolu."
+			],
+			[
+				"takunyali",
+				"Dolunun süresi olmaz beyefendi. Boş öyle değil. Boş dediniz mi ardından hemen biri gelir."
+			],
+			[
+				"ic",
+				"Ses yukarıdan geldi. Takunyalar yerde, sahibi onların hizasında değil."
+			]
+		],
+		"etki": [
+			"bayrak:bl_tanisti"
+		],
+		"git": "bl_hub"
+	},
+	"bl_yine": {
+		"dal": [
+			[
+				"bl_sert",
+				"bl_yine2"
+			]
+		],
+		"satir": [
+			[
+				"takunyali",
+				"Dolu. Siz misiniz?"
+			]
+		],
+		"git": "bl_hub"
+	},
+	"bl_yine2": {
+		"satir": [
+			[
+				"takunyali",
+				"Dolu. Vuruşunuzdan tanıdım, menteşe de tanıdı.",
+				"urkek"
+			]
+		],
+		"git": "bl_hub"
+	},
+	"bl_hub": {
+		"sec": [
+			{
+				"m": "Bir kare buldum.",
+				"kosul": [
+					"bl_k2",
+					"!bl_v2"
+				],
+				"etki": [
+					"bayrak:bl_v2",
+					"olay:bl_ver2"
+				],
+				"git": "bl_ver2"
+			},
+			{
+				"m": "Bir kare daha buldum.",
+				"kosul": [
+					"bl_k3",
+					"bl_v2",
+					"!bl_v3"
+				],
+				"git": "bl_ver3"
+			},
+			{
+				"m": "Kazanın ağzında bir kare vardı.",
+				"kosul": [
+					"bl_k4",
+					"bl_v3",
+					"!bl_v4"
+				],
+				"git": "bl_ver4"
+			},
+			{
+				"m": "Elimde daha ilerisinden bir kare var.",
+				"kosul": [
+					"|",
+					[
+						"bl_k3",
+						"!bl_v2"
+					],
+					[
+						"bl_k4",
+						"!bl_v2"
+					],
+					[
+						"bl_k4",
+						"!bl_v3",
+						"!bl_k3"
+					]
+				],
+				"git": "bl_sira"
+			},
+			{
+				"m": "Neden çıkmıyorsun?",
+				"kosul": [
+					"!bl_neden"
+				],
+				"git": "bl_neden"
+			},
+			{
+				"m": "Takunyaların burada. Sen neredesin?",
+				"git": "bl_ayak",
+				"bir": true
+			},
+			{
+				"m": "Adın ne?",
+				"git": "bl_ad",
+				"bir": true
+			},
+			{
+				"m": "Ayak izlerin hâlâ ıslak.",
+				"kosul": [
+					"bl_ayak"
+				],
+				"git": "bl_islak",
+				"bir": true
+			},
+			{
+				"m": "Dış kapının kilidi kendi kendine döndü.",
+				"kosul": [
+					"bl_neden"
+				],
+				"git": "bl_ip",
+				"bir": true
+			},
+			{
+				"m": "Ne yiyorsun orada?",
+				"kosul": [
+					"bl_gorev"
+				],
+				"git": "bl_ye",
+				"bir": true
+			},
+			{
+				"m": "Çık artık. Sırada bekleyen var.",
+				"kosul": [
+					"!bl_gorev"
+				],
+				"sert": true,
+				"git": "bl_cik",
+				"bir": true
+			},
+			{
+				"m": "Sonra uğrarım.",
+				"git": "bl_git"
+			}
+		]
+	},
+	"bl_git": {
+		"dal": [
+			[
+				"bl_gitti",
+				"bl_git2"
+			]
+		],
+		"satir": [
+			[
+				"takunyali",
+				"Uğrayın. Kapıyı çekerseniz sevinirim, cereyan takunyaları oynatıyor."
+			]
+		],
+		"etki": [
+			"bayrak:bl_gitti"
+		]
+	},
+	"bl_git2": {
+		"dal": [
+			[
+				"bl_git3",
+				"bl_git4"
+			]
+		],
+		"satir": [
+			[
+				"takunyali",
+				"Buradayım. Bunu da ilk defa söylemek hoşuma gidiyor.",
+				"yumusak"
+			]
+		],
+		"etki": [
+			"bayrak:bl_git3"
+		]
+	},
+	"bl_git4": {
+		"satir": [
+			[
+				"ic",
+				"İçeriden cevap gelmedi. Başını salladığını varsaydım."
+			]
+		]
+	},
+	"bl_ayak": {
+		"satir": [
+			[
+				"takunyali",
+				"Oturağın üstünde, çömelmiş vaziyetteyim. Yerde beni takunyalar temsil ediyor."
+			],
+			[
+				"deniz",
+				"Burunları duvara dönük."
+			],
+			[
+				"takunyali",
+				"Kapıya dönük dursalar çıkacağım sanılır. Kimseye boş yere umut vermek istemem."
+			]
+		],
+		"etki": [
+			"bayrak:bl_ayak"
+		],
+		"git": "bl_hub"
+	},
+	"bl_islak": {
+		"satir": [
+			[
+				"takunyali",
+				"Kurulanmadım. Islak adam yeni çıkmış sayılır, yeni çıkanı da ararlar diye düşündüm."
+			],
+			[
+				"deniz",
+				"Arayan oldu mu?"
+			],
+			[
+				"takunyali",
+				"Siz çaldınız. Banyoyu aradığınızı biliyorum. Yine de saydım.",
+				"kirgin"
+			]
+		],
+		"git": "bl_hub"
+	},
+	"bl_ad": {
+		"satir": [
+			[
+				"takunyali",
+				"Ad sormayın. Adın arkasından oda numarası sorulur.",
+				"urkek"
+			],
+			[
+				"deniz",
+				"Oda numaran ne?"
+			],
+			[
+				"takunyali",
+				"Otuz altı."
+			],
+			[
+				"ic",
+				"Kapımın tam karşısında örülmüş bir kapı var. Numarasını da tuğlanın arkasında bırakmışlar."
+			]
+		],
+		"git": "bl_hub"
+	},
+	"bl_cik": {
+		"satir": [
+			[
+				"takunyali",
+				"Sırada bir sandalye var. Onunla konuştuk, acelesi yokmuş.",
+				"kizgin"
+			],
+			[
+				"deniz",
+				"Ben varım."
+			],
+			[
+				"takunyali",
+				"Sizin odanız var. Odası olan beklemez, uğrar.",
+				"urkek"
+			]
+		],
+		"etki": [
+			"bayrak:bl_sert"
+		],
+		"git": "bl_hub"
+	},
+	"bl_neden": {
+		"satir": [
+			[
+				"takunyali",
+				"Duş almaya çıkmıştım. On dakika sürdü, hadi on bir diyelim. Döndüğümde kapımı örmüşlerdi."
+			],
+			[
+				"takunyali",
+				"Harç ıslaktı, ben de ıslaktım. Bir süre karşılıklı durup hangimizin önce kuruyacağına baktık."
+			],
+			[
+				"deniz",
+				"İtiraz etmedin mi?"
+			],
+			[
+				"takunyali",
+				"Örmeden önce kapıya vurup içeride kimse var mı diye sormuşlar. Yoktu. Ben koridordaydım, arkalarında duruyordum.",
+				"kirgin"
+			],
+			[
+				"deniz",
+				"Söyleseydin."
+			],
+			[
+				"takunyali",
+				"Bana sormadılar ki. İçeriye sordular."
+			],
+			[
+				"ic",
+				"Haklı. Bu binada sorular kapılara sorulur."
+			],
+			[
+				"takunyali",
+				"Ben de üstünde dolu yazan tek yere girdim."
+			]
+		],
+		"etki": [
+			"bayrak:bl_neden"
+		],
+		"git": "bl_haber"
+	},
+	"bl_haber": {
+		"satir": [
+			[
+				"takunyali",
+				"Yalnız bir işim var, onu bitirmeden çıkamam. Duvara gazete kareleri çivilemişler, malum iş için. Birinde ben varım."
+			],
+			[
+				"takunyali",
+				"Dinleyin. 'Otuz altı numarada oturan kiracı havlusunu alıp koridora çıktı. Odasına dönen...' Kare burada bitiyor. Koparan, cümlenin tam belinden koparmış."
+			],
+			[
+				"takunyali",
+				"Üç kare daha olmalı. Banyonun gazetesi banyodan çıkmaz. Ya bir çividedir ya da bir işe yaramıştır."
+			]
+		],
+		"sec": [
+			{
+				"m": "Bakarım.",
+				"git": "bl_olur"
+			},
+			{
+				"m": "Sonunu öğrenince ne olacak?",
+				"git": "bl_sonu"
+			},
+			{
+				"m": "Bir gazete parçası için mi oturuyorsun orada?",
+				"sert": true,
+				"git": "bl_kir"
+			}
+		]
+	},
+	"bl_olur": {
+		"satir": [
+			[
+				"takunyali",
+				"Acele etmeyin. Haber eski, ben de eskidim, ikimiz de bir yere gitmiyoruz.",
+				"yumusak"
+			]
+		],
+		"etki": [
+			"bayrak:bl_gorev"
+		]
+	},
+	"bl_sonu": {
+		"satir": [
+			[
+				"takunyali",
+				"'Bulundu' diye bitiyorsa çıkar, bulunduğum yere giderim. 'Aranıyor' diye bitiyorsa oturur beklerim."
+			],
+			[
+				"deniz",
+				"Ya bitmiyorsa?"
+			],
+			[
+				"takunyali",
+				"O zaman yazanı ayıplarım.",
+				"urkek"
+			]
+		],
+		"etki": [
+			"bayrak:bl_gorev"
+		]
+	},
+	"bl_kir": {
+		"satir": [
+			[
+				"takunyali",
+				"Sizin kapınız duruyor beyefendi. Kapısı duran insan her şeyi küçümseyebilir.",
+				"kirgin"
+			],
+			[
+				"ic",
+				"Kapım duruyor. Bunun övünülecek bir şey olduğu hiç aklıma gelmemişti."
+			],
+			[
+				"takunyali",
+				"Bulursanız yine de uzatın. Kırgınlık okumaya engel değil."
+			]
+		],
+		"etki": [
+			"bayrak:bl_gorev",
+			"bayrak:bl_sert"
+		]
+	},
+	"bl_ip": {
+		"satir": [
+			[
+				"takunyali",
+				"İpi ben çekiyorum. Bir ucu kilitte, öbür ucu bileğimde. Çalanı bekletmek ayıp."
+			],
+			[
+				"deniz",
+				"Ama önce suyu kesiyorsun."
+			],
+			[
+				"takunyali",
+				"Su sesi duyan, içeride biri var sanıyor."
+			],
+			[
+				"deniz",
+				"Var."
+			],
+			[
+				"takunyali",
+				"Evet. Ona daha alışamadım.",
+				"urkek"
+			]
+		],
+		"git": "bl_hub"
+	},
+	"bl_ye": {
+		"satir": [
+			[
+				"takunyali",
+				"Otuz dört numara arada yufka bırakıyor. Kapısının aralığından geçen tek yemek o."
+			],
+			[
+				"deniz",
+				"Zinciri takılıyken buraya nasıl geliyor?"
+			],
+			[
+				"takunyali",
+				"Gelmiyor. Bıraktığını duyuyorum. İnsanı düşünülmek de bir süre tutuyor.",
+				"yumusak"
+			]
+		],
+		"git": "bl_hub"
+	},
+	"bl_sira": {
+		"satir": [
+			[
+				"takunyali",
+				"Yok, sondan okumam. Kendi haberim olunca heyecanlanıyorum. Aradaki kareyi bulursanız bunu da alırım."
+			]
+		],
+		"git": "bl_hub"
+	},
+	"bl_ver2": {
+		"satir": [
+			[
+				"ic",
+				"Kâğıdı kapının altından ittim. Islak bir el çıktı, köşesinden tutup çekti."
+			],
+			[
+				"takunyali",
+				"'...olmadı. Müdüriyet iki gün bekledi, sonra kapıyı ördürdü. İçerisi boştu, yalnız yatağın bir yanı çukurdu.'"
+			],
+			[
+				"takunyali",
+				"Çukurun kirasını istiyorlarmış. O çukuru dokuz yılda yaptım.",
+				"kirgin"
+			]
+		],
+		"sec": [
+			{
+				"m": "Yatağın öbür yanı?",
+				"yumusak": true,
+				"git": "bl_v2a"
+			},
+			{
+				"m": "Duvarcı seni görmedi mi?",
+				"git": "bl_v2b"
+			},
+			{
+				"m": "Ben devamına bakayım.",
+				"git": ""
+			}
+		]
+	},
+	"bl_v2a": {
+		"satir": [
+			[
+				"takunyali",
+				"Dümdüz. Belki gelen olur diye o yana hiç geçmedim."
+			],
+			[
+				"deniz",
+				"Geldi mi?"
+			],
+			[
+				"takunyali",
+				"Bir gece yastık düştü. Sesine kalkıp hoş geldin dedim.",
+				"yumusak"
+			],
+			[
+				"ic",
+				"Benim yatağın da bir yanı düz. Bunu ona söylemedim."
+			]
+		]
+	},
+	"bl_v2b": {
+		"satir": [
+			[
+				"takunyali",
+				"Gördü. Malayı uzatmamı istedi, uzattım."
+			],
+			[
+				"deniz",
+				"Kendi kapını örerlerken."
+			],
+			[
+				"takunyali",
+				"Rica etti ama. Uzun zamandır kimse benden bir şey istememişti.",
+				"kirgin"
+			]
+		]
+	},
+	"bl_ver3": {
+		"satir": [
+			[
+				"ic",
+				"Karenin son satırında otuz beş numara var. Evdeymiş, kapıyı açmamış. Otuz beş numara benim."
+			]
+		],
+		"sec": [
+			{
+				"m": "Kâğıdı olduğu gibi uzat.",
+				"etki": [
+					"bayrak:bl_v3",
+					"olay:bl_ver3"
+				],
+				"git": "bl_v3a"
+			},
+			{
+				"m": "Son satırı yırtıp uzat.",
+				"etki": [
+					"bayrak:bl_v3",
+					"bayrak:bl_yirtik",
+					"olay:bl_ver3y"
+				],
+				"git": "bl_v3b"
+			},
+			{
+				"m": "Şimdi verme.",
+				"git": "bl_v3c"
+			}
+		]
+	},
+	"bl_v3c": {
+		"satir": [
+			[
+				"ic",
+				"Kâğıdı cebime geri koydum. Otuz beş numara orada da ses çıkarmadı."
+			]
+		]
+	},
+	"bl_v3a": {
+		"satir": [
+			[
+				"takunyali",
+				"'Otuz iki içeriden üç kere çaldı. Otuz üç öksürdü. Otuz dört onu dört santimden tanıdığını söyledi.' Sağ olsunlar.",
+				"yumusak"
+			],
+			[
+				"takunyali",
+				"'Tam karşısında oturan otuz beş numara evdeydi. Kapıyı açmadı.'",
+				"urkek"
+			],
+			[
+				"takunyali",
+				"Siz kaç numaradansınız?"
+			]
+		],
+		"sec": [
+			{
+				"m": "Otuz beş.",
+				"git": "bl_v3a1"
+			},
+			{
+				"m": "Otuz üç.",
+				"git": "bl_v3a2"
+			},
+			{
+				"m": "Cevap verme.",
+				"sus": true,
+				"git": "bl_v3a3"
+			}
+		]
+	},
+	"bl_v3a1": {
+		"satir": [
+			[
+				"takunyali",
+				"Anladım.",
+				"kirgin"
+			],
+			[
+				"ic",
+				"Kapının ardında bir damla düştü. Sonra bir tane daha."
+			],
+			[
+				"deniz",
+				"Uyuyordum diyebilirdim. Uyanıktım. Açarsam bir şey sorarlar diye açmadım."
+			],
+			[
+				"takunyali",
+				"Ben de o yüzden buradayım. Demek iki kapının ardında aynı şeyi yapmışız.",
+				"yumusak"
+			]
+		],
+		"etki": [
+			"bayrak:bl_itiraf"
+		],
+		"git": "bl_v3s"
+	},
+	"bl_v3a2": {
+		"satir": [
+			[
+				"takunyali",
+				"O zaman öksürün."
+			],
+			[
+				"ic",
+				"Öksürdüm. Kendi numaramdan daha inandırıcı çıktı."
+			],
+			[
+				"takunyali",
+				"Bu sigara öksürüğü. Otuz üçünki kurudur, geceleri dinlerdim.",
+				"kirgin"
+			]
+		],
+		"etki": [
+			"bayrak:bl_yalan"
+		],
+		"git": "bl_v3s"
+	},
+	"bl_v3a3": {
+		"satir": [
+			[
+				"ic",
+				"Cevap vermedim. İkimiz de kapıya baktık, o içinden, ben dışından."
+			],
+			[
+				"takunyali",
+				"Peki. Haberde de konuşmuyorsunuz zaten.",
+				"kirgin"
+			]
+		],
+		"git": "bl_v3s"
+	},
+	"bl_v3b": {
+		"satir": [
+			[
+				"takunyali",
+				"'Otuz iki içeriden üç kere çaldı. Otuz üç öksürdü. Otuz dört onu dört santimden tanıdığını söyledi.' Sağ olsunlar.",
+				"yumusak"
+			],
+			[
+				"takunyali",
+				"Altı yırtılmış. Eski yırtık sararır beyefendi. Bu bembeyaz."
+			]
+		],
+		"sec": [
+			{
+				"m": "Ben yırttım. Otuz beş numarayım, kapıyı açmadım.",
+				"git": "bl_v3a1"
+			},
+			{
+				"m": "Kazan yakmıştır.",
+				"git": "bl_v3b1"
+			}
+		]
+	},
+	"bl_v3b1": {
+		"satir": [
+			[
+				"takunyali",
+				"Kazan yakar beyefendi. Yırtmaz.",
+				"kirgin"
+			],
+			[
+				"ic",
+				"Yırttığım satır avucumda. Terleyince mürekkebi çıktı, şimdi elimde yazıyor."
+			]
+		],
+		"etki": [
+			"bayrak:bl_yalan"
+		],
+		"git": "bl_v3s"
+	},
+	"bl_v3s": {
+		"satir": [
+			[
+				"takunyali",
+				"Bir kare kaldı. Isınan bir yere bakın, kâğıdı en çok orada harcarlar."
+			]
+		]
+	},
+	"bl_ver4": {
+		"satir": [
+			[
+				"ic",
+				"Karenin altı yanmış. Kapıyı biri çalmış, kim olduğunu yalnız kazan biliyor."
+			]
+		],
+		"sec": [
+			{
+				"m": "Kâğıdı olduğu gibi uzat.",
+				"etki": [
+					"bayrak:bl_v4",
+					"olay:bl_ver4"
+				],
+				"git": "bl_s0"
+			},
+			{
+				"m": "Sakla. Bulamadığını söyle.",
+				"git": "bl_sakla"
+			}
+		]
+	},
+	"bl_sakla": {
+		"satir": [
+			[
+				"deniz",
+				"Son kareyi bulamadım."
+			],
+			[
+				"takunyali",
+				"Olsun. Arandığını bilmek de bir şeydir, kareler için bile.",
+				"yumusak"
+			],
+			[
+				"ic",
+				"Kare cebimde. Yanık yeri elimi boyadı."
+			]
+		]
+	},
+	"bl_s0": {
+		"satir": [
+			[
+				"takunyali",
+				"'Örülen kapıyı bir kişi çaldı. Orada artık oda olmadığı söylendi. Kişi bir daha çaldı. Adını soran muhabirimize dönüp...'"
+			],
+			[
+				"ic",
+				"Uzun süre ses çıkmadı. Sonra kâğıdı çevirdi, arkasına baktı. Orada da yoktu."
+			],
+			[
+				"takunyali",
+				"Sonu yanmış.",
+				"urkek"
+			],
+			[
+				"takunyali",
+				"Biri çalmış. Orada olmadığımı söylemişler, bir daha çalmış. Sizce kimdi?"
+			]
+		],
+		"git": "bl_s1"
+	},
+	"bl_s1": {
+		"soru": "Kapının ardında bekliyor.",
+		"sec": [
+			{
+				"m": "Bendim.",
+				"kosul": [
+					"!bl_inanmadi"
+				],
+				"git": "bl_s_ben"
+			},
+			{
+				"m": "Bilmiyorum. Sonunu sen yaz.",
+				"git": "bl_s_kalem",
+				"etki": [
+					"olay:bl_kalem"
+				]
+			},
+			{
+				"m": "Kimse değildir. Duvarcı harcı yoklamıştır.",
+				"git": "bl_s_kimse"
+			}
+		]
+	},
+	"bl_s_ben": {
+		"dal": [
+			[
+				"bl_itiraf",
+				"bl_s_ben0"
+			],
+			[
+				"bl_yalan",
+				"bl_s_red"
+			]
+		],
+		"satir": [
+			[
+				"takunyali",
+				"Kapıyı açmayan da sizdiniz."
+			],
+			[
+				"deniz",
+				"O da bendim. İkisi arasında yarım saat var."
+			]
+		],
+		"git": "bl_s_ben3"
+	},
+	"bl_s_ben0": {
+		"satir": [
+			[
+				"takunyali",
+				"Kapıyı açmayan da sizdiniz."
+			],
+			[
+				"deniz",
+				"O da bendim. İkisi arasında yarım saat var. O yarım saatte ayakta durdum."
+			]
+		],
+		"git": "bl_s_ben3"
+	},
+	"bl_s_red": {
+		"satir": [
+			[
+				"takunyali",
+				"Siz bana numaranızı bile doğru söylemediniz.",
+				"kirgin"
+			]
+		],
+		"sec": [
+			{
+				"m": "Otuz beşim. Kapıyı açmayan bendim, sonra çalan da.",
+				"etki": [
+					"bayrak:bl_itiraf"
+				],
+				"git": "bl_s_ben4"
+			},
+			{
+				"m": "Haklısın. Söylemedim.",
+				"etki": [
+					"bayrak:bl_inanmadi"
+				],
+				"git": "bl_s_red2"
+			}
+		]
+	},
+	"bl_s_red2": {
+		"satir": [
+			[
+				"takunyali",
+				"Bunu doğru söylediniz. Baştan sorayım: Sizce kimdi?"
+			]
+		],
+		"git": "bl_s1"
+	},
+	"bl_s_ben4": {
+		"satir": [
+			[
+				"takunyali",
+				"Bu ikisini bir arada kimse uydurmaz. Uyduran, birini saklar."
+			]
+		],
+		"git": "bl_s_ben3"
+	},
+	"bl_s_ben3": {
+		"satir": [
+			[
+				"takunyali",
+				"Muhabire adınızı niye vermediniz?"
+			],
+			[
+				"deniz",
+				"Verseydim haber bana dönerdi. Haber senindi."
+			],
+			[
+				"takunyali",
+				"Demek arandım.",
+				"yumusak"
+			],
+			[
+				"ic",
+				"İçeride biri ağırlığını yere verdi. Tahta, uzun zamandır ilk kez dolu dolu gıcırdadı."
+			],
+			[
+				"takunyali",
+				"Siz evinize gidin. Ben ardınızdan toparlanırım. Çıkarken görülmeye alışık değilim."
+			]
+		],
+		"etki": [
+			"bayrak:bl_son_ben"
+		]
+	},
+	"bl_s_kalem": {
+		"satir": [
+			[
+				"ic",
+				"Kalemi kapının altından yuvarladım. El çıktı, bir süre dokunmadan yanında durdu."
+			],
+			[
+				"takunyali",
+				"İnsanın kendi haberini yazması yakışık almaz.",
+				"urkek"
+			],
+			[
+				"deniz",
+				"Başkaları yazınca neresinden kestiklerini gördün."
+			],
+			[
+				"takunyali",
+				"'Kiracı bulunduğu yerde bulunmuştur.' Nasıl?",
+				"yumusak"
+			],
+			[
+				"deniz",
+				"Nokta koyma."
+			],
+			[
+				"takunyali",
+				"Koymadım. Siz evinize gidin. Gerisi uzun, bir de takunyaları çevireceğim.",
+				"yumusak"
+			]
+		],
+		"etki": [
+			"bayrak:bl_son_kalem"
+		]
+	},
+	"bl_s_kimse": {
+		"satir": [
+			[
+				"takunyali",
+				"Harcı."
+			],
+			[
+				"deniz",
+				"Islakken yoklanır. Tutmuş mu diye."
+			],
+			[
+				"takunyali",
+				"Doğru. İki kere yoklanır. Aklıma gelmeliydi.",
+				"kirgin"
+			],
+			[
+				"ic",
+				"Söylediğim mantıklıydı. Mantıklı şeyleri genelde susmam gereken yerde söylüyorum."
+			],
+			[
+				"takunyali",
+				"Teşekkür ederim beyefendi. İnsan neyi beklemediğini bilince eşyası hafifliyor."
+			],
+			[
+				"takunyali",
+				"Siz evinize gidin. Işığı açık bırakın, bana değil, sandalyeye."
+			]
+		],
+		"etki": [
+			"bayrak:bl_son_kimse"
+		]
+	},
+	"bl_bek_ben": {
+		"satir": [
+			[
+				"ic",
+				"İçeriden kumaş sesi geliyor. Biri havlusunu dörde katlıyor, sonra beğenmeyip baştan."
+			]
+		]
+	},
+	"bl_bek_kalem": {
+		"satir": [
+			[
+				"ic",
+				"Kalem sesi geliyor. Bölmedim."
+			]
+		]
+	},
+	"bl_bek_kimse": {
+		"satir": [
+			[
+				"ic",
+				"Bu sefer nefesini tutmuyor. Veriyor, uzun uzun."
+			]
+		]
+	},
+	"bl_ev_ben": {
+		"satir": [
+			[
+				"ic",
+				"Kapımın karşısından bir kazıma sesi geliyor. Tuğlaya sürten bir kaşık bu. Sabırlı bir kaşık."
+			]
+		]
+	},
+	"bl_ev_kalem": {
+		"satir": [
+			[
+				"ic",
+				"Koridordan ıslak ayak sesi geçti. Gitti, bir şey yapıştırdı, geri döndü."
+			]
+		]
+	},
+	"bl_ev_kimse": {
+		"satir": [
+			[
+				"ic",
+				"Koridordan takunya sesi geçti. Kapımın tam karşısında durdu, bir daha da yürümedi."
+			]
+		]
+	},
+	"bl_bos_ben": {
+		"satir": [
+			[
+				"ic",
+				"Dil beyaza dönmüş. Kapıyı aralık bırakmış, çekmeyi unutmuş değil. İlk defa gerek duymamış."
+			]
+		]
+	},
+	"bl_bos_kimse": {
+		"satir": [
+			[
+				"ic",
+				"Dil beyaza dönmüş: boş. İçerisi hâlâ biri varmış gibi duruyor, nezaketen."
+			]
+		]
+	},
+	"bl_haber_ben": {
+		"satir": [
+			[
+				"ic",
+				"Dört kareyi yan yana getirmiş. Yanık yere kendi eliyle yazmış: 'Karşı komşusu olduğu anlaşıldı. Kiracı evine dönmüştür.'"
+			]
+		]
+	},
+	"bl_haber_kimse": {
+		"satir": [
+			[
+				"ic",
+				"Dört kareyi yan yana getirmiş. Yanık yere kendi eliyle yazmış: 'Duvarcı olduğunu söyledi. Kiracı bu arada kurumuştur.'"
+			]
+		]
+	},
+	"bl_sabun_ben": {
+		"satir": [
+			[
+				"ic",
+				"Kalıp sabundan bir kapı yontmuş. Kolu var, eşiği var. Kilit yapmamış."
+			]
+		]
+	},
+	"bl_sabun_kimse": {
+		"satir": [
+			[
+				"ic",
+				"Sabundan bir şey yontmuş, sonra ıslak bırakmış. Bir kapıya benziyormuş, artık sabuna benziyor."
+			]
+		]
+	},
+	"bl_ip_bak": {
+		"satir": [
+			[
+				"ic",
+				"Kilitten bir ip çıkıyor, borunun üstünden aşıp ikinci bölmeye iniyor. Kapıyı açan el çok yorulmuyormuş."
+			]
+		]
+	},
+	"bl_ip_bos": {
+		"satir": [
+			[
+				"ic",
+				"İp boşta sallanıyor. Artık kapıyı açmak için birinin gelmesi gerekecek."
+			]
+		]
+	},
+	"bl_kal1": {
+		"satir": [
+			[
+				"takunyali",
+				"Dolu.",
+				"yumusak"
+			],
+			[
+				"deniz",
+				"Biliyorum."
+			],
+			[
+				"takunyali",
+				"Bilerek çalıyorsunuz. O başka tabii.",
+				"yumusak"
+			]
+		]
+	},
+	"bl_kal2": {
+		"satir": [
+			[
+				"takunyali",
+				"İkinci paragraftayım. Yatağın düz yanını yazıyorum. Çukurdan uzun sürdü."
+			],
+			[
+				"deniz",
+				"Acele etme."
+			],
+			[
+				"takunyali",
+				"Etmiyorum. Kâğıt arada kuruyor, sonra gene ıslatıyorum."
+			]
+		]
+	},
+	"bl_kal3": {
+		"satir": [
+			[
+				"takunyali",
+				"Gazeteye göndermeyeceğim. Kare kare koparıyorlar."
+			],
+			[
+				"deniz",
+				"Ne yapacaksın?"
+			],
+			[
+				"takunyali",
+				"Kapının altından uzatırım. Siz okursunuz, bir de sandalye.",
+				"yumusak"
+			]
+		]
+	},
+	"bl_kal4": {
+		"satir": [
+			[
+				"ic",
+				"İki kere vurdum. İçeriden iki kere vurdu. Bu binada buna sohbet diyoruz."
+			]
+		]
+	},
+	"bl_kagit": {
+		"satir": [
+			[
+				"ic",
+				"Kapının altından bir kâğıt uzatmış. 'Kiracı bulunduğu yerde bulunmuştur ve' diyor. Nokta yok."
+			]
+		]
+	},
+	"bl_or_kalem": {
+		"satir": [
+			[
+				"ic",
+				"Tuğlanın üstüne ıslak bir kâğıt yapıştırmış: 'Otuz altı yerindedir. Banyoda.'"
+			]
+		]
+	},
+	"bl_or_kimse": {
+		"satir": [
+			[
+				"ic",
+				"Takunyalar örülü kapının önünde, burunları duvara dönük. İçleri kuru."
+			]
+		]
+	},
+	"bl_or_kimse2": {
+		"satir": [
+			[
+				"ic",
+				"Takunyalar duruyor. Birisi giyer diye bekliyorum, sonra ayaklarının ölçüsünü aklımda tuttuğumu fark ediyorum."
+			]
+		]
+	},
+	"bl_or_ben1": {
+		"satir": [
+			[
+				"ic",
+				"Örülü kapının ortasından tuğla sökülmüş. Söktüklerini boy sırasına dizmiş. İçeride ışık var."
+			],
+			[
+				"takunyali",
+				"Buyurun, açık sayılır.",
+				"yumusak"
+			],
+			[
+				"deniz",
+				"Müdüriyet görürse?"
+			],
+			[
+				"takunyali",
+				"Kapıyı kapattılar. Pencereden söz eden olmadı."
+			],
+			[
+				"deniz",
+				"Yatak duruyor mu?"
+			],
+			[
+				"takunyali",
+				"Duruyor. Öbür yanı hâlâ düz.",
+				"yumusak"
+			]
+		]
+	},
+	"bl_or_ben2": {
+		"satir": [
+			[
+				"takunyali",
+				"Bugün de duş aldım. Dönünce kapım buradaydı. Yani yoktu, ama bıraktığım gibi yoktu."
+			],
+			[
+				"deniz",
+				"Alışırsın."
+			],
+			[
+				"takunyali",
+				"Alıştım. Şimdi de geri alışıyorum.",
+				"yumusak"
+			]
+		]
+	},
+	"bl_or_ben3": {
+		"satir": [
+			[
+				"takunyali",
+				"Kapınızın altından ışık sızıyor geceleri. Bir şey istediğimden değil, bilin diye söylüyorum."
+			],
+			[
+				"deniz",
+				"Rahatsız mı ediyor?"
+			],
+			[
+				"takunyali",
+				"Hayır beyefendi. Tam tersi neyse o.",
+				"yumusak"
+			]
+		]
+	},
+	"bl_or_ben4": {
+		"satir": [
+			[
+				"ic",
+				"Aralıktan başımı salladım. İçeriden bir takunya tıkırdadı. Bu kadarı ikimize de yetiyor."
+			]
+		]
+	},
+	"bl_b2": {
+		"satir": [
+			[
+				"ic",
+				"Çivideki destenin en altında kalmış. Üsttekiler hava durumu, bu bir insan."
+			]
+		]
+	},
+	"bl_b3": {
+		"satir": [
+			[
+				"ic",
+				"Otuz beş numara evdeymiş, kapıyı açmamış. O gün kapıya vurulduğunu biliyorum. Neden diye bakmadığımı da."
+			]
+		]
+	},
+	"bl_b4": {
+		"satir": [
+			[
+				"ic",
+				"Kazanın kapağına sokuşturmuşlar, tutuştururken lazım olur diye. Yarısını kazan okumuş."
+			]
+		]
+	}
+}

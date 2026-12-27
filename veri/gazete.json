@@ -1,0 +1,540 @@
+{
+	"sayfalar": [
+		{
+			"ad": "gazete_1",
+			"ust": [
+				"Akşam baskısı",
+				"8 Kül Perşembe",
+				"Fiyatı 2 soluk, okumak ayrıca"
+			],
+			"baslik": "Fenerbahçe son dakika yine şampiyonluğu kaçırdı!",
+			"spot": "Eyüpspor futbolcusunun orta sahadan takım arkadaşına pas atacak diye yanlışlıkla şut çekti ve Ederson kayıp düşerek gol yedi!",
+			"foto": "Ederson, top ve zemin. Zemin bu pozisyondan sonra maçın adamı seçildi.",
+			"haber": [
+				"Maçın son dakikasına kadar her şey yolundaydı. Fenerbahçe yönetimi kupayı koymak için vitrinin tozunu aldırmış, vitrinde kirasız oturan örümceğe tahliye kâğıdı göndermişti. Örümcek kâğıdı okudu, güldü ve yerinden kıpırdamadı.",
+				"Son dakikada Eyüpspor futbolcusu topu orta sahada ayağına aldı. Arkadaşı on adım ötedeydi, el sallıyordu. Futbolcu ona doğru, annesine çay uzatır gibi nazikçe vurdu. Top önce arkadaşına baktı, sonra vazgeçti.",
+				"Görgü tanıklarına göre top havada dört dakika kaldı. Bu sırada tribünde iki nikâh kıyıldı, biri bozuldu. Top bir ara kubbeye değdi, özür diledi ve alçalmaya başladı.",
+				"Ederson topu bekliyordu. Kollarını açtı, bir adım attı, zemin ise bir adım geri çekildi. Kalecinin ayakları başka bir şehre, gövdesi yere gitti. Düşmesi o kadar uzun sürdü ki yedek kulübesi arada yemeğini yedi. Top, yerde yatan kaleciyi rahatsız etmemek için parmak ucunda yürüyerek çizgiyi geçti.",
+				"Gol olunca statta tek ses çıkmadı. Yalnız örümcek alkışladı, sekiz ayağı olduğu için kalabalık sanıldı.",
+				"Golü atan futbolcu gözyaşları içinde takım arkadaşından özür diledi. Arkadaşı hâlâ pası bekliyor. Kendisine battaniye ve çorba götürüldü. Pas gelene kadar sahadan ayrılmayacağını, gerekirse oraya ev yapacağını söyledi. Belediye arsaya bakmaya geldi.",
+				"Fenerbahçe maçın son dakikasının tekrar oynanması için başvurdu. Başvuru kabul edildi, son dakika tekrar oynandı, sonuç değişmedi. Bir kez daha oynandı. Bu kez Ederson düşmemek için baştan yere yattı, top üstünden atladı.",
+				"Kulüp şimdi son dakikanın tamamen kaldırılmasını istiyor. Bundan böyle maçların seksen dokuzuncu dakikada kimseye haber verilmeden bitirilmesi öneriliyor."
+			],
+			"kutular": [
+				{
+					"baslik": "Samsunspor ilk defa şampiyon oluyor!",
+					"buyuk": true,
+					"metin": [
+						"Haber Samsun'a güvercinle ulaştı. Güvercin de inanmadığı için iki kere gidip geldi.",
+						"Şehirde kimse şampiyon olunca ne yapılacağını bilmiyordu. Komşudan kullanma kılavuzu istendi, komşu vermedi. Halk önce sevindi, sonra sıraya girdi, sıranın ne sırası olduğu anlaşılmadı.",
+						"Kupa akşama doğru şehre geldi, kapıyı çaldı, içeri buyur edildi. Kendisine çay ve üç çeşit pide ikram edildi. Kupa yatıya kalıyor."
+					]
+				},
+				{
+					"baslik": "Kayma raporu",
+					"satir": [
+						[
+							"Kayan",
+							"Kaleci"
+						],
+						[
+							"Kaydıran",
+							"Zemin"
+						],
+						[
+							"Kayma boyu",
+							"Yarım gün"
+						],
+						[
+							"Kaymaya şahit",
+							"42 bin kişi"
+						],
+						[
+							"Tutmaya çalışan",
+							"Yok"
+						],
+						[
+							"Suçlu",
+							"Yer çekimi"
+						]
+					],
+					"metin": [
+						"Yer çekimi ifadesinde herkese eşit davrandığını söyledi."
+					]
+				},
+				{
+					"baslik": "Taraftar ne dedi?",
+					"metin": [
+						"“Seneye bizim.” Bunu söyleyen beyefendi, seneyi evinde bir kavanozda saklıyor.",
+						"“Son dakikaya bakmıyorum, o dakikayı hiç yaşamadım. Bu yüzden komşularımdan epey gencim.”",
+						"“Üzülmedim, üzüntüyü sezon başında peşin ödemiştim.”"
+					]
+				}
+			],
+			"ilan": [
+				{
+					"baslik": "Satılık konfeti",
+					"metin": [
+						"Sarı lacivert, hiç havaya atılmamış. Taşınma değil, yılgınlık sebebiyle."
+					]
+				},
+				{
+					"baslik": "Kayıp aranıyor",
+					"metin": [
+						"Bir adet şampiyonluk. En son son dakikada görülmüştür. Görenlerin söylememesi rica olunur."
+					]
+				},
+				{
+					"baslik": "Şehirden kısa kısa",
+					"metin": [
+						"Bugün bir de eylem oldu, bitti. Yer kalmadığı için ikinci sayfada."
+					]
+				}
+			]
+		},
+		{
+			"ad": "gazete_2",
+			"ust": [
+				"Sayfa 2",
+				"ŞEHİR VE DÜZEN",
+				"8 Kül Perşembe"
+			],
+			"baslik": "Bugün şehrin bu sistemine karşı eylem düzenleyen protestocular eylem sonucunda öldürüldü.",
+			"spot": "Sistemin sağlığı yerinde. Kendisini ziyaret edenlere teşekkür etti, çiçek yerine borç getirilmesini rica etti.",
+			"foto": "Eylem alanı, eylemden on dakika sonra. Fotoğrafta eylemciler görünmüyor. Eylemden önce de pek görünmüyorlardı.",
+			"haber": [
+				"Protestocular sabah erkenden toplandı. Ellerinde pankart, ceplerinde pankart taşıma izni, izinlerin üstünde de izin pulu vardı. Pulu yalayan memur, eylemi baştan beri desteklemediğini tadından anladığını söyledi.",
+				"Kalabalığa dağılması için üç dakika verildi. Üç dakikanın ücreti peşin alındı. Ücret ödenirken süre doldu. Süreyi uzatmak isteyenler başka bir kuyruğa yönlendirildi, o kuyruğun sonu eylemin ortasına çıkıyordu.",
+				"Ardından şapkalı memurlar müdahale etti. Memurların başı olmadığı için olayı gören olmadı. Şapkalar ayrı ayrı sorguya çekildi, hepsi de o sırada havada olduklarını söyledi.",
+				"Emanet sözcüsü, müdahalenin ölçülü olduğunu bildirdi. Ölçüyü alan terzi, ceketi salıya yetiştireceğini söyledi.",
+				"Sözcü, protestocuların hayatını kaybettiği yolundaki sözlere de karşı çıktı. “Kaybolan bir şey yok,” dedi. “Hayatlar bizde kayıtlıydı, geri aldık. Makbuzları kapılarının altından atıldı.”",
+				"Ölenlerden on dokuzu akşam vardiyasına gelmediği için ayrıca uyarı aldı. İkinci uyarıda işten çıkarılacaklar. Üçüncü uyarıda yeniden işe alınıp bir daha çıkarılacaklar.",
+				"Olayın araştırılması için bir kurul kuruldu. Kurul masaya oturdu, masanın bir ayağının kısa olduğunu gördü ve önce onu araştırmaya karar verdi. Masa suçlu bulundu.",
+				"Meydan öğleden sonra yıkandı. Suyun parası, eyleme katılmayanlar arasında bölüştürülecek. Karara itiraz etmek isteyenler yarın aynı yerde, aynı saatte toplanabilir."
+			],
+			"kutular": [
+				{
+					"baslik": "Rakamlarla eylem",
+					"satir": [
+						[
+							"Katılan",
+							"62"
+						],
+						[
+							"Dağılan",
+							"62"
+						],
+						[
+							"Toplanan",
+							"62"
+						],
+						[
+							"Haklı bulunan istek",
+							"3"
+						],
+						[
+							"Yerine getirilen",
+							"0"
+						],
+						[
+							"Yeniden kullanılır pankart",
+							"38"
+						],
+						[
+							"Kesilen fatura",
+							"62"
+						]
+					],
+					"metin": [
+						"Sayılar birbirini tuttuğu için olay kapandı."
+					]
+				},
+				{
+					"baslik": "Eleştiriye açığız",
+					"metin": [
+						"Düzen Müdürlüğü, şikâyet kutusunun yirmi dört saat açık olduğunu hatırlattı. Kutunun altı da açıktır.",
+						"Kutu meydanın ortasında duruyor. Meydana çıkmak yasak. Yasağı şikâyet etmek isteyenler kutuyu kullanabilir."
+					]
+				},
+				{
+					"baslik": "Vatandaş ne yapmalı?",
+					"metin": [
+						"1. Pencereden bakmayın.",
+						"2. Baktıysanız görmeyin.",
+						"3. Gördüyseniz unutun.",
+						"4. Unutamıyorsanız size yardımcı olacak bir arkadaşımız yola çıktı."
+					]
+				},
+				{
+					"baslik": "Görenler anlatıyor",
+					"metin": [
+						"“Hiçbir şey görmedim. İki kere görmedim.” Köşedeki simitçi.",
+						"“Çok güzel bağırıyorlardı. Sonra daha güzel sustular.” Karşı balkondaki hanım.",
+						"“Ben de katılacaktım, sıra bana gelmedi.” Hâlâ kuyrukta bekleyen bey."
+					]
+				}
+			],
+			"ilan": [
+				{
+					"baslik": "Yarınki eylem iptal",
+					"metin": [
+						"Katılımcı yetersizliğinden iptal edilmiştir. Pankartlar emanetten alınabilir."
+					]
+				},
+				{
+					"baslik": "Devren kiralık",
+					"metin": [
+						"62 oda, eşyalı. Çayları ocakta, hâlâ sıcak. Acele edilmesi rica olunur."
+					]
+				},
+				{
+					"baslik": "Düzeltme",
+					"metin": [
+						"Dünkü sayımızda “Her şey yolunda” yazmıştık. Düzeltecek bir şey bulamadık."
+					]
+				}
+			]
+		},
+		{
+			"ad": "gazete_3",
+			"ust": [
+				"8 Kül Perşembe",
+				"ÖĞRENCİ DERTLERİ",
+				"Sayfa 3"
+			],
+			"baslik": "Yurtta sular kesildi, öğrenciler yıkanmamak için sonunda haklı bir sebep buldu!",
+			"spot": "Yenimuhacir’deki Gazi Evrenos KYK Erkek Yurdu’nda kanalizasyon patladı. Öğrenciler kokuyu üç gün boyunca oda arkadaşlarından bildi.",
+			"foto": "Elektrik kesilince odanın tek ampulü ders çalıştırıyor. Kendisi de finalden kalacak.",
+			"haber": [
+				"Yenimuhacir’deki Gazi Evrenos KYK Erkek Yurdu’nda sular dün yine kesildi. Durumu ilk fark eden, banyoda şampuanlı kalan bir öğrenci oldu. Kendisi üç gündür köpüklü geziyor, arkadaşları onu bulut sanıp altında şemsiye açıyor.",
+				"Kesintiden etkilenmeyen öğrenciler de çıktı. İkinci kattan bir genç, suların kesildiğini dördüncü gün, o da başkasından duydu. “Ben zaten bayramdan bayrama yıkanıyorum,” diyen genç, odasında tek başına kalıyor. Oda altı kişilik.",
+				"Sular kesikken kanalizasyon patladı. Alt kat sakinleri olayı önce yemekhanenin yeni menüsü sandı. İki öğrenci tepsisiyle sıraya girdi, biri ikinci tabağı istedi.",
+				"Taşkın ikinci saatte koridora çıktı. Bir öğrenci kayıp terliğini önünden yüzerek geçerken gördü, arkasından el salladı. Terlik kantine kadar gidip döndü, yolda iki de çorap edinmişti. Nöbetçi memur kayık istedi, depodan can yeleği yerine iki yastık geldi.",
+				"Kokuya birinci gün kimse dayanamadı, ikinci gün alışıldı. Üçüncü gün taşkın çekildi, koku gitmedi. Öğrenciler kokuyu takip etti, takip bir öğrencinin spor ayakkabısında sona erdi. Kanalizasyondan özür dilendi.",
+				"Su gece yarısı geri geldi, ama gelirken üstüne bir şey almamış. O kadar soğuk akıyordu ki duşa giren öğrenci, çıktığında dedesinin askerlik anılarını anlatmaya başladı. Bir başkası donmamak için türkü söyledi. Komşu odalar dilekçe verdi, suyun değil türkünün kesilmesini istedi.",
+				"Elektrik ise bazen gidiyor ve saatlerce gelmiyor. Giderken nereye gittiğini söylemiyor, telefonu da kapalı. Karanlıkta herkes şarj aletine sarılıp ağladı. Bir öğrenci mecburen oda arkadaşıyla konuştu, adını öğrendi. İki yıldır aynı odadalarmış.",
+				"Kesinti sırasında bütün yurdun ders çalışacakken çalışamadığı anlaşıldı. Elektrik gelince bu ortadan kalktı, kimse yine çalışmadı. Bir öğrenci, finalden kaldığı üç dersi de kesintiye bağladı. Derslerin ikisi kesintiden önceydi.",
+				"Öğrenciler toplanıp şikâyet dilekçesi yazmaya karar verdi. Kalem bulunamadı. Bütün yurtta bir tane kalem çıktı, onun da sahibi sınav haftasında kiraya veriyordu. Dilekçe sonunda makarna sosuyla yazıldı, gece acıkan biri tarafından yendi.",
+				"Usta çağrıldı, borulara baktı, borular da ustaya baktı. Tamir için gün verildi. Gün geldi, usta gelmedi. Öğrenciler ustayı yadırgamadı, onlar da sabah dersine aynı şekilde gidiyor."
+			],
+			"kutular": [
+				{
+					"baslik": "Yurdun durumu",
+					"satir": [
+						[
+							"Sıcak su",
+							"Söylenti"
+						],
+						[
+							"Soğuk su",
+							"Çok soğuk"
+						],
+						[
+							"Elektrik",
+							"Gezmede"
+						],
+						[
+							"Kanalizasyon",
+							"Taşkın"
+						],
+						[
+							"Boru tamiri",
+							"Asla"
+						],
+						[
+							"Temiz çorap",
+							"1 tek"
+						],
+						[
+							"Hazır makarna",
+							"Bitmez"
+						]
+					],
+					"metin": [
+						"Çorabın öteki teki kendi isteğiyle ayrıldı."
+					]
+				},
+				{
+					"baslik": "Öğrenciler dertli",
+					"metin": [
+						"“Duşa girerken vedalaşıyoruz.” Birinci sınıf.",
+						"“Karanlıkta makarna yaptım, sabah baktım ayakkabı bağıymış. Fena değildi.” İkinci sınıf.",
+						"“Patlayan borudan üç yıl önce kaybettiğim kaşık çıktı. Yıkayacaktım, su yoktu. Makarnayı onunla yedim.” Üçüncü sınıf.",
+						"“Sekizinci yılım, alıştım.” İki yıllık bölümde okuyan bey."
+					]
+				},
+				{
+					"baslik": "Bugünün programı",
+					"satir": [
+						[
+							"08.00",
+							"Kalkılmaz"
+						],
+						[
+							"12.00",
+							"Su gider"
+						],
+						[
+							"14.00",
+							"Kalkılır"
+						],
+						[
+							"19.00",
+							"Elektrik gider"
+						],
+						[
+							"19.01",
+							"Çalışmaya niyet"
+						],
+						[
+							"03.00",
+							"Makarna"
+						]
+					],
+					"metin": [
+						"Program su ve elektriğin keyfine göre değişebilir, öğrencininki değişmez."
+					]
+				},
+				{
+					"baslik": "Annelere duyuru",
+					"metin": [
+						"Oğlunuz “yedim” diyorsa yememiştir. “Çalışıyorum” diyorsa uyumuştur. “Param var” diyorsa o sizin oğlunuz değildir."
+					]
+				}
+			],
+			"ilan": [
+				{
+					"baslik": "Satılık ders kitabı",
+					"metin": [
+						"Hiç açılmamış, kokusu üstünde. Sahibi dördüncü sınıfta."
+					]
+				},
+				{
+					"baslik": "Oda arkadaşı aranıyor",
+					"metin": [
+						"Yıkanan, horlamayan. İkisi bir arada olmuyorsa horlasın."
+					]
+				},
+				{
+					"baslik": "Emanet kova",
+					"metin": [
+						"Su gelince dolduracak, gelmeyince oturacak biri için uygun."
+					]
+				}
+			]
+		},
+		{
+			"ad": "gazete_4",
+			"ust": [
+				"Sayfa 4",
+				"ŞEHİRDE HAYAT",
+				"8 Kül Perşembe"
+			],
+			"baslik": "Gökyüzü tamire alındı, vatandaştan bir süre yukarı bakmaması istendi",
+			"spot": "Usta merdiveni dayadı, bir baktı, dişinin arasından hava çekti ve “Bunu kim taktıysa yanlış takmış,” dedi.",
+			"foto": "Usta gökyüzünün sökülen parçasına çıkarken. Merdivenin kalanı yarın gelecek.",
+			"haber": [
+				"Dün gece saat üç sularında gökyüzünün Orta Kat’a bakan köşesi gevşedi ve bir balkonun üstüne düştü. Balkonda çamaşır asan hanım, parçayı katlayıp dolaba kaldırdığını söyledi. Kendisine iade fişi kesildi.",
+				"Olay yerine gelen usta, gökyüzünü eliyle yokladı, tıklattı, kulağını dayadı. İçinin boş olduğunu, eskiden böyle yapılmadığını, eskiden gökyüzünün som olduğunu anlattı. Bu sırada çırağı merdiveni değil, merdivenin dayandığı duvarı tutuyordu.",
+				"Usta parça beklediği için gökyüzünün yerine şimdilik bir masa örtüsü gerildi. Örtü karelidir. Kuşların bir kısmı kareleri takip edip yolunu kaybetti, bir kısmı yolunu ilk defa buldu.",
+				"Tamirin ne kadar süreceği sorulunca usta “yarın” dedi. Hangi yarın olduğu sorulunca aletlerini topladı. Aletlerin arasında gökyüzüne ait olmayan bir de kaşık bulundu, kaşığın sahibi aranıyor.",
+				"Mahalle sakinleri durumdan şikâyetçi değil. Üst katta oturan bir bey, yıllardır yukarı bakmadığını, bir keresinde bakmak istediğini ama sırada önünde iki kişi olduğunu belirtti.",
+				"Hesap akşama doğru çıkarıldı. Gökyüzünü kullananlar kullandığı kadar, kullanmayanlar kullanmadığı kadar ödeyecek. Altında duranlardan ayrıca gölge parası alınacak."
+			],
+			"kutular": [
+				{
+					"baslik": "Kendi cenazesine geç kaldı",
+					"metin": [
+						"Liman’da oturan bir bey, kendi cenazesine yirmi dakika geç kaldı. Törende yer bulamadı, arkada ayakta durdu.",
+						"Konuşmaları çok beğendi, anlatılan kişiyle tanışmak istediğini söyledi. Çıkışta helvadan iki kere aldı."
+					]
+				},
+				{
+					"baslik": "Günün yemeği: Taş çorbası",
+					"metin": [
+						"Bir tencere su, bir orta boy taş. Taşı yıkayın, incitmeden suya bırakın. Taş yumuşayana kadar kaynatın.",
+						"Yumuşamadıysa siz yumuşayana kadar bekleyin. Dört kişiliktir, taş ertesi gün de kullanılır."
+					]
+				},
+				{
+					"baslik": "Burcunuz",
+					"metin": [
+						"Kova: Tavanınız akıyor.",
+						"Terazi: Bakkal sizi eksik tartıyor.",
+						"Balık: Bugün denize kıyısı olan kararlar almayın.",
+						"Başak: Geçen haftaki burcunuzu okumuşsunuz, tekrar yaşayacaksınız."
+					]
+				},
+				{
+					"baslik": "Hava",
+					"satir": [
+						[
+							"Sabah",
+							"Kül"
+						],
+						[
+							"Öğle",
+							"Kareli"
+						],
+						[
+							"Akşam",
+							"Ücretli"
+						]
+					],
+					"metin": [
+						"Şemsiyelerin ters tutulması önerilir."
+					]
+				}
+			],
+			"ilan": [
+				{
+					"baslik": "Takas",
+					"metin": [
+						"Az kullanılmış çaydanlığımı, içinde düşünebileceğim bir başla değişirim."
+					]
+				},
+				{
+					"baslik": "Aranıyor",
+					"metin": [
+						"Gökyüzünden düşen kaşık. Çay kaşığı değil, tatlı kaşığı. Tatlısı da kayıp."
+					]
+				},
+				{
+					"baslik": "Kiralık gölge",
+					"metin": [
+						"Serin, sessiz, tek kişilik. Sahibi öğleden sonra kullanıyor."
+					]
+				}
+			]
+		},
+		{
+			"ad": "gazete_5",
+			"ilanlar": true,
+			"ust": [
+				"8 Kül Perşembe",
+				"KÜÇÜK İLANLAR",
+				"Sayfa 5"
+			],
+			"baslik": "Alan da pişman, satan da",
+			"bulmaca": {
+				"baslik": "Günün bulmacası",
+				"sol": [
+					"1. Borcun öteki adı",
+					"4. Borcun bir başka adı",
+					"7. Ödenmezse ne olur?"
+				],
+				"alt": [
+					"2. Kapıyı çalan kim?",
+					"3. Kapıyı niye açtın?",
+					"5. Boş bırakınız"
+				],
+				"metin": [
+					"Doğru çözenlere ikinci bir bulmaca borçlanacağız."
+				]
+			},
+			"liste": [
+				[
+					"Satılık merdiven",
+					"Yalnız yukarı çıkar. İnişi için ayrıca görüşülür."
+				],
+				[
+					"Kayıp",
+					"Şemsiyemi kaybettim. Yağmuru bulan ıslanmasın, bana haber versin."
+				],
+				[
+					"Tecrübeli",
+					"Yirmi yıl bekledim. Her türlü beklemeye giderim, yatılı olur."
+				],
+				[
+					"Satılık saat",
+					"Günde iki kere doğruyu gösterir. İkisinde de uyuyorsunuz."
+				],
+				[
+					"Ders verilir",
+					"Susma dersi. İlk ders sessizdir, sonrakiler de."
+				],
+				[
+					"Acele satılık",
+					"Acelem var. Fiyatı uygun, kendisi yorucudur."
+				],
+				[
+					"Ev arkadaşı",
+					"Sandalyemle ikimiz yaşıyoruz, üçüncü arıyoruz. Oturmayacak biri olsun."
+				],
+				[
+					"Bulundu",
+					"Sağ eldiven bulundu. İçinde el yoktu, telaş edilmesin."
+				],
+				[
+					"Teşekkür",
+					"Beni bugüne kadar aramayan bütün akrabalarıma teşekkürü borç bilirim."
+				],
+				[
+					"Devren",
+					"Müşterisi hazır dükkân. Müşteri tek kişi, sabahtan beri çıkmıyor."
+				],
+				[
+					"Nişan bozuldu",
+					"Yüzüğü iade ediyorum. Parmak da içinde kaldı, çıkaran olursa memnun olurum."
+				],
+				[
+					"Satılık kapı",
+					"Duvarı yok. Kibar insanlar için idealdir."
+				],
+				[
+					"Aranıyor",
+					"Dün buraya ilan veren bey aranıyor. Parası eksik çıktı, ilanı da kayıp."
+				],
+				[
+					"Kiralık",
+					"Pencere kenarı. Penceresi başka yerde, manzarası taksitle."
+				]
+			]
+		},
+		{
+			"ad": "gazete_6",
+			"kisa": true,
+			"ust": [
+				"Sayfa 6",
+				"HÜKÜMETİN SAYFASI",
+				"8 Kül Perşembe"
+			],
+			"baslik": "Bugün de çok iyiydik",
+			"spot": "Hükümet, hükümeti yılın hükümeti seçti. İkinciliği de kimseye bırakmadı.",
+			"foto": "Sayın Yetkili kendisini tebrik ediyor. Alkışlar önceden kaydedilmiştir.",
+			"haber": [
+				"Dün akşam yapılan törende hükümet kendisine teşekkür plaketi verdi. Plaketi alırken çok şaşırdı, böyle bir şeyi hiç beklemediğini, konuşmasını ancak üç hafta önceden hazırlayabildiğini söyledi.",
+				"Sayın Yetkili, açlığın tokluk oranına göre düzenlendiğini, karanlığın da yüzde yüz yerli olduğunu müjdeledi. Salon ayakta alkışladı. Salonda sandalye yoktu.",
+				"Halkın memnuniyeti de ölçüldü. Memnun olanlar elini kaldırdı, memnun olmayanların eli kaldırıldı."
+			],
+			"kutular": [
+				{
+					"baslik": "Bir yılda neler yaptık?",
+					"satir": [
+						[
+							"Söz verilen köprü",
+							"1"
+						],
+						[
+							"Açılışı yapılan köprü",
+							"7"
+						],
+						[
+							"Köprü",
+							"0"
+						]
+					],
+					"metin": [
+						"Nehir de henüz yok, acele etmedik."
+					]
+				},
+				{
+					"baslik": "Eleştiri köşesi",
+					"metin": [
+						"Bu köşe, eleştiri gelmediği için boş bırakılacaktı. Boşluk da eleştiri sayıldığı için dolduruldu."
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,85 @@
+{
+	"aciklama": "Karşı camdaki komşunun kâğıtları. Kelimeler sözcük başından aranır; '=' ile başlayan tam eşleşir. {DEDI}: Deniz'in kâğıdı, {SON}: son sözcüğü, {AD}: yazdığı ad. 'hemen': cevap, o sorunun kendisidir. Komşu dava hakkında hiçbir şey bilmez, bilir gibi de konuşmaz.",
+	"hayir": ["hayır", "=yok", "görmü", "göremi", "değil", "olmaz", "istemi", "bakma", "olmam", "yazmam", "vermem"],
+	"evet": ["evet", "gör", "tabi", "olur", "=he", "tamam", "=var", "burada", "elbette", "peki", "bakıyor", "bakar"],
+	"sira": [
+		{
+			"id": "gor", "kagit": "BENİ GÖRÜYOR MUSUNUZ?", "ic": "kk_gor",
+			"cevap": [
+				{"k": "hayir", "m": "GÖRMEYEN BİRİ İÇİN GÜZEL YAZIYORSUNUZ."},
+				{"k": "evet", "m": "DEMEK GÖRÜNÜYORUM. OTURUP BİRAZ DÜŞÜNECEĞİM."},
+				{"k": [], "m": "YAZMIŞSINIZ. DEMEK GÖRÜNÜYORUM."}
+			]
+		},
+		{
+			"id": "tanik", "kagit": "BAKILMAYANI KAYITTAN SİLİYORLAR. TANIĞIM OLUN.", "ic": "kk_tanik",
+			"cevap": [
+				{"k": "hayir", "m": "HAKLISINIZ. TANIĞIN DA TANIĞI GEREKİYOR.", "sonra": "kim"},
+				{"k": "evet", "m": "ADINIZI YAZIN. ADSIZ TANIK SAYILMIYOR.", "sonra": "ad", "hemen": true},
+				{"k": [], "m": "BUNU KABUL SAYDIM. ADINIZI YAZIN.", "sonra": "ad", "hemen": true}
+			]
+		},
+		{
+			"id": "ad", "kagit": "", "ic": "kk_ad",
+			"cevap": [
+				{"k": "hayir", "m": "ADINI VERMEYEN BİRİ GÖRDÜ, DİYE YAZDIM."},
+				{"k": [], "m": "{AD} GÖRDÜ. TUTANAĞA BÖYLE GEÇTİ.", "tanik": true}
+			]
+		},
+		{
+			"id": "kim", "kagit": "PEKİ SİZE KİM BAKIYOR?", "ic": "kk_kim",
+			"cevap": [
+				{"k": ["hüsnü", "balık", "balığ"], "m": "BALIK SAYILMAZ DİYORLAR. İTİRAZ EDİN."},
+				{"k": ["elif", "defne", "karım", "eşim", "kızım", "ailem"], "m": "MASADA İKİ KÂSE VAR. BAŞKA BİR ŞEY SORMAYACAĞIM."},
+				{"k": ["ece", "çocuk"], "m": "ÇOCUKLAR UZUN BAKAR. KIYMETİNİ BİLİN."},
+				{"k": ["=sen", "=siz", "komşu"], "m": "O HÂLDE ÖDEŞTİK. SAYIM KOLAY OLACAK."},
+				{"k": ["kimse", "hiç", "=yok", "bilmi"], "m": "BEN BAKIYORUM. İSTERSENİZ TUTANAĞA YAZDIRIN."},
+				{"k": [], "m": "OKUDUM. YİNE DE ARADA BEN BAKARIM."}
+			]
+		},
+		{
+			"id": "sayim", "kagit": "BU GECE SAYIMA GELİYORLAR. PERDENİZİ KAPATMAYIN.", "ic": "kk_sayim", "olay": true,
+			"cevap": []
+		}
+	],
+	"sayim": {
+		"tanikli": "CAMA BAKTILAR. SİZ ORADAYDINIZ. BİR YIL VERDİLER.",
+		"taniksiz": "TANIKSIZDIM. PERDENİZ AÇIKTI. AÇIK PERDE YETİYORMUŞ.",
+		"silindi": "BU DAİREDE KİMSE GÖRÜLMEMİŞTİR.",
+		"dondu": "BİRİ YAZARSA SİLEMİYORLARMIŞ. IŞIĞI GERİ VERDİLER."
+	},
+	"sohbet": [
+		{"k": ["adın", "adınız", "kimsin", "kimsiniz", "ismin"], "m": "ADIM TUTANAKTA. YANIMDA TAŞIMIYORUM."},
+		{"k": ["merhaba", "selam", "iyi geceler", "iyi akşam", "günaydın"], "m": "SİZE DE. BURADA HEP GECE, ZORLUK ÇEKMEDİM."},
+		{"k": ["nasıl"], "m": "YANIYORUM. BENDE BU İYİ DEMEK."},
+		{"k": ["kafa", "başın", "ampul", "lamba", "ışık", "ışığ", "sön", "parla"], "m": "KIRK MUMLUĞUM. GENÇKEN YÜZ MUMLUKTUM."},
+		{"k": ["soğuk", "üşü", "donu", "kalorifer", "soba", "ısın"], "m": "CAMA YAKLAŞIN. BİRAZ ISITIYORUM, DEDİLER."},
+		{"k": ["=kar", "karı", "yağmur", "hava"], "m": "CAMIN BU YANI HEP KURU. YAĞIŞI SİZDEN ÖĞRENİYORUM."},
+		{"k": ["sigara", "duman", "tütün"], "m": "SİZ ÜFLEYİNCE PENCERENİZ DE ÜFLÜYOR."},
+		{"k": ["müzik", "gramofon", "plak", "şarkı"], "m": "CAM SESİ GEÇİRMİYOR. AYAĞINIZDAN TAKİP EDİYORUM."},
+		{"k": ["bira", "rakı", "şarap", "içki", "sarhoş"], "m": "BEN İÇEMEM. KISA DEVRE."},
+		{"k": ["uyku", "uyu", "rüya", "yorgun"], "m": "UYUDUĞUMDA MAHALLE KARARIYOR. ŞİKÂYET GELİYOR."},
+		{"k": ["neon", "yüz", "tabela"], "m": "O GÖZÜNÜ HİÇ AÇMADI. MESAİDE SAYILIYOR."},
+		{"k": ["dava", "cinayet", "anne", "atölye", "duvar", "sokak", "gördün", "duydun", "şüpheli", "katil", "ipucu"], "m": "AŞAĞISI BURADAN GÖRÜNMÜYOR. BENDEN TANIK ÇIKMAZ."},
+		{"k": ["=gel", "gelin", "buluş", "aşağı", "tanış", "kahve", "çay"], "m": "İNERSEM BURASI KARANLIK KALIR."},
+		{"k": ["yalnız", "sıkıl", "özle"], "m": "İKİ PENCERE BİR SOKAK EDER. AZ DEĞİL."},
+		{"k": ["özür", "affet", "üzgün"], "m": "ÖZRÜNÜZ BÜYÜK HARFLİYDİ. YETTİ."},
+		{"k": ["teşekkür", "sağ ol", "sağol"], "m": "BUNU ÇERÇEVELETECEĞİM. DUVARIM VAR."},
+		{"k": ["defol", "aptal", "sus", "bakma", "git"], "m": "KIRILDIM. CAM SAĞLAM."},
+		{"k": ["sevi", "aşk", "güzel"], "m": "BUNU OKUYUNCA BİR AN SÖNDÜM. FARK ETTİNİZ Mİ?"},
+		{"k": ["sayım", "tutanak", "memur", "kayıt", "kayd"], "m": "MEMURUN DA PENCERESİ YOKMUŞ. ONA ÜZÜLDÜM."},
+		{"k": [], "soru": true, "m": "SORUNUZU DUVARA ASTIM. CEVABI GELİRSE İNDİRİRİM."},
+		{"k": [], "soru": true, "m": "BUNU BANA DA SORDULAR. BAŞKA BİR GECEYDİ."},
+		{"k": [], "m": "“{SON}” DEMİŞSİNİZ. ONU EN ÜSTE KOYDUM."},
+		{"k": [], "m": "OKUDUM. SONRA IŞIĞIMI KISIP BİR DAHA OKUDUM."},
+		{"k": [], "m": "“{SON}.” BU KELİMEYİ BİRİ SÖYLEYELİ ÇOK OLDU."},
+		{"k": [], "m": "KÂĞIDINIZ TERSTEN DE İYİ. SİZ O YANINI GÖRÜYORSUNUZ."},
+		{"k": [], "m": "BUNU SAKLAYACAĞIM. YERİM DAR AMA YASSI ŞEYLER SIĞIYOR."}
+	],
+	"kendi": [
+		"BUGÜN DE SİLİNMEDİM. HABERİNİZ OLSUN.",
+		"NEON YÜZ SİZE Mİ DÖNÜK, BANA MI?",
+		"LAMBANIZ SOLA EĞİK. BENİMKİ DE ÖYLE BAŞLADI.",
+		"BİR ŞEY YAZMASANIZ DA OLUR. PERDE YETİYOR."
+	]
+}

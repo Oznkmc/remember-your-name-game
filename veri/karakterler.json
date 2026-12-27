@@ -1,0 +1,38 @@
+{
+  "karakterler": [
+    {
+      "id": "deniz",
+      "ad": "Deniz Aral",
+      "unvan": "Dedektif",
+      "hazir": true,
+      "parcalar": {
+        "yuz": [["kemikli", "Kemikli"], ["koseli", "Köşeli"], ["yorgun", "Yorgun"], ["yarali", "Yaralı"]],
+        "sac": [["geriye", "Geriye taranmış"], ["uzun_daginik", "Uzun, dağınık"], ["kivircik", "Kıvırcık"], ["yandan", "Yandan ayrık"], ["topuz", "Arkada toplu"], ["sifir", "Sıfıra vurulmuş"], ["", "Kel"]],
+        "sakal": [["", "Tıraşlı"], ["kirli", "Kirli sakal"], ["kisa", "Kısa sakal"], ["uzun", "Uzun sakal"], ["biyik", "Bıyık"], ["keci", "Keçi sakalı"]],
+        "kiyafet": [["trenckot", "Kemerli trençkot"], ["palto", "Uzun palto, atkı"], ["hirka", "Örgü hırka, çanta"], ["ceket", "Deri ceket, bot"]],
+        "gozluk": [["", "Yok"], ["gozluk", "Yuvarlak gözlük"]]
+      },
+      "beden": {"trenckot": [1.0, 1.0], "palto": [1.02, 0.94], "hirka": [0.97, 1.03], "ceket": [0.99, 1.02]},
+      "paletler": [
+        {"id": "kul", "ad": "Kül ve pas", "deri": "c29a7e", "dis": "8c7b5e", "dis2": "7a6a50", "ic": "b9b4a6", "aksan": "a3392c", "pantolon": "42434c", "ayakkabi": "2e2623", "taban": "191617", "kemer": "54402f", "metal": "b08d4c"},
+        {"id": "gece", "ad": "Gece ve arduvaz", "deri": "bfa08c", "dis": "30384a", "dis2": "262d3d", "ic": "75777c", "aksan": "a07c3c", "pantolon": "26272f", "ayakkabi": "1e1c20", "taban": "111115", "kemer": "3a3034", "metal": "9aa0a6"},
+        {"id": "yosun", "ad": "Yosun ve kâğıt", "deri": "c4967a", "dis": "5b6650", "dis2": "4a5443", "ic": "c9bd9e", "aksan": "b5562c", "pantolon": "5a4d42", "ayakkabi": "3b2a20", "taban": "1c1714", "kemer": "6b472c", "metal": "a88a55"},
+        {"id": "liman", "ad": "Liman ve kan", "deri": "b58869", "dis": "4a2f2a", "dis2": "9c8f7b", "ic": "4f565a", "aksan": "c8452f", "pantolon": "3d443f", "ayakkabi": "2a211d", "taban": "141213", "kemer": "2f2724", "metal": "a5a29a"},
+        {"id": "duman", "ad": "Duman", "deri": "b9a293", "dis": "6d6f76", "dis2": "5a5c64", "ic": "9a9a9a", "aksan": "3f8c86", "pantolon": "37383e", "ayakkabi": "232327", "taban": "131316", "kemer": "3d3c42", "metal": "b5b8bd"}
+      ],
+      "sac_renkleri": [["siyah", "Siyah", "25222a"], ["kahve", "Kahve", "4a3529"], ["kir", "Kır düşmüş", "6a6668"], ["ak", "Ak", "aaa6a2"], ["kizil", "Koyu kızıl", "6b3626"]],
+      "sabit": {"yuz": "yorgun", "sac": "kivircik", "sakal": "kirli", "kiyafet": "ceket", "gozluk": "", "palet": "liman", "sac_rengi": "kahve", "kontur": 2.5},
+      "tarzlar": [
+        {"id": "kul_dedektifi", "ad": "Kül Dedektifi", "aciklama": "Kemerli trençkot, gevşek kravat, kirli sakal. Klasik polisiye.", "secim": {"yuz": "koseli", "sac": "geriye", "sakal": "kirli", "kiyafet": "trenckot", "gozluk": "", "palet": "kul", "sac_rengi": "siyah", "kontur": 2.5}},
+        {"id": "arsiv_hayaleti", "ad": "Arşiv Hayaleti", "aciklama": "Uzun koyu palto, dik yaka, omuza dökülen kır saç. Yaşayan bir gölge.", "secim": {"yuz": "kemikli", "sac": "uzun_daginik", "sakal": "keci", "kiyafet": "palto", "gozluk": "", "palet": "gece", "sac_rengi": "kir", "kontur": 2.0}},
+        {"id": "yorgun_filozof", "ad": "Yorgun Filozof", "aciklama": "Örgü hırka, kitap çantası, yuvarlak gözlük, dolgun sakal. Uykusuz bir öğretmen gibi.", "secim": {"yuz": "yorgun", "sac": "kivircik", "sakal": "uzun", "kiyafet": "hirka", "gozluk": "gozluk", "palet": "yosun", "sac_rengi": "kahve", "kontur": 1.6}},
+        {"id": "dip_kavgacisi", "ad": "Dip Kavgacısı", "aciklama": "Kürk yakalı ince deri ceket, bot, kırık burun, yara izi. Sokağın diliyle konuşur.", "secim": {"yuz": "yarali", "sac": "sifir", "sakal": "biyik", "kiyafet": "ceket", "gozluk": "", "palet": "liman", "sac_rengi": "siyah", "kontur": 3.6}}
+      ]
+    },
+    {"id": "fitil", "ad": "Fitil", "unvan": "Muhbir çocuk", "hazir": false},
+    {"id": "sevda", "ad": "Sevda", "unvan": "Amir", "hazir": false},
+    {"id": "nuri", "ad": "Nuri", "unvan": "Çorbacı", "hazir": false},
+    {"id": "leyla", "ad": "Leyla", "unvan": "Ses", "hazir": false},
+    {"id": "aziz", "ad": "Aziz Tunalı", "unvan": "Kurucu", "hazir": false}
+  ]
+}

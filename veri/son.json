@@ -1,0 +1,380 @@
+{
+ "muzik": "son",
+ "kapanis": [
+  [
+   2,
+   4,
+   "ic",
+   "Eve döndüm. Karşı duvara yine yazmışlardı."
+  ],
+  [
+   7,
+   5.6,
+   "ic",
+   "Her hafta siliyorlar. Her hafta biri, hiç üşenmeden, yeniden yazıyor."
+  ],
+  [
+   14,
+   4.6,
+   "ic",
+   "Kim olduğunu bilmiyorum. Boyası benden çok dayanıyor."
+  ]
+ ],
+ "hatirlat": {
+  "sure": 50,
+  "altyazi": [
+   [
+    2,
+    4.4,
+    "ic",
+    "Ece ilk iş annesinin yüzüne baktı. Olmayan yüze."
+   ],
+   [
+    7.4,
+    3.8,
+    "ece",
+    "Kıpırdama anne. Burnunu eğri çiziyorum."
+   ],
+   [
+    12,
+    4.6,
+    "ic",
+    "Mum boya porselende tutmaz, dediler. Tuttu.",
+    "sema_tam"
+   ],
+   [
+    12,
+    4.6,
+    "ic",
+    "Mum boya porselende tutmaz, dediler. Yarısı tuttu.",
+    "!sema_tam"
+   ],
+   [
+    17.5,
+    2.8,
+    "sema",
+    "Kaç gün olmuş?",
+    "sema_tam"
+   ],
+   [
+    17.5,
+    2.8,
+    "sema",
+    "Bu yüzü kim çiziyor?",
+    "!sema_tam"
+   ],
+   [
+    21,
+    3.6,
+    "ece",
+    "Dokuz. Ama saymadım.",
+    "sema_tam"
+   ],
+   [
+    21,
+    3.6,
+    "ece",
+    "Ben. Sen öğretmiştin. Ben de sana öğretirim.",
+    "!sema_tam"
+   ],
+   [
+    25.6,
+    5.2,
+    "ic",
+    "Adı döndü. Borcu da döndü. Kırk bir bin üç yüz soluk.",
+    "!dosya_tamam"
+   ],
+   [
+    25.6,
+    5.2,
+    "ic",
+    "Borcunu istemeye geldiler. Dosyayı okuttum. Ölüye borç yazılamıyormuş. Kendi kuralları.",
+    "dosya_tamam"
+   ],
+   [
+    31.6,
+    6.4,
+    "ic",
+    "Emanet kapıyı iki kez çaldı. Kapı kâğıt olduğu için duyulmadı. Bir süre daha duyulmaz.",
+    "!dosya_tamam"
+   ],
+   [
+    31.6,
+    6.4,
+    "ic",
+    "Kapıyı iki kez çaldılar. Üçüncüsünde kâğıdı altından ittiler: 'Merhumeye geçmiş olsun.'",
+    "dosya_tamam"
+   ],
+   [
+    38.8,
+    4.2,
+    "ic",
+    "Kadir köşede duruyor. Gel diyen yok. Git diyen de.",
+    [
+     "!kapali_kadir",
+     "!kadir_dost"
+    ]
+   ],
+   [
+    38.8,
+    4.2,
+    "ic",
+    "Kadir köşede duruyor. Sema duvara bir sandalye çizdi. Oturmasını söylemedi. Çizdi.",
+    [
+     "kadir_dost",
+     "!kapali_kadir"
+    ]
+   ],
+   [
+    38.8,
+    4.2,
+    "ic",
+    "Kadir evde yok. Kuşu gördüm, bandı sökülmüştü. Ötmedi.",
+    "kapali_kadir"
+   ],
+   [
+    43.8,
+    5.6,
+    "ic",
+    "Bir kadına acısını geri verdim. Teşekkür etti. Doğru muydu, bilmiyorum.",
+    "sema_tam"
+   ],
+   [
+    43.8,
+    5.6,
+    "ic",
+    "Bir kadına acısını geri verdim, gerisini kızı tamamlıyor. Doğru muydu, bilmiyorum.",
+    "!sema_tam"
+   ]
+  ]
+ },
+ "birak": {
+  "sure": 49,
+  "altyazi": [
+   [
+    2,
+    5.4,
+    "ic",
+    "Ece 'buldunuz mu' diye sordu. 'Hayır' dedim. Kolay söyledim. Bu beni korkuttu.",
+    "!soz"
+   ],
+   [
+    2,
+    5.4,
+    "ic",
+    "Ece 'buldunuz mu' diye sordu. 'Hayır' dedim. Avucumdaki yazıya baktı, sonra bana.",
+    "soz"
+   ],
+   [
+    8.4,
+    2.6,
+    "ece",
+    "Peki."
+   ],
+   [
+    12,
+    3.2,
+    "ic",
+    "Yine 'peki' dedi.",
+    "!soz"
+   ],
+   [
+    12,
+    3.2,
+    "ic",
+    "Peki, dedi. Yazıyı parmağıyla sildi. Nazikçe.",
+    "soz"
+   ],
+   [
+    16,
+    5.4,
+    "ic",
+    "Sabah kapıda bir kâğıt vardı. Kapalı, dikili, tam başının ölçüsünde."
+   ],
+   [
+    22.4,
+    3,
+    "ece",
+    "Bunu siz mi bıraktınız?"
+   ],
+   [
+    26,
+    2.2,
+    "deniz",
+    "Rüzgâr."
+   ],
+   [
+    29,
+    4,
+    "ece",
+    "Rüzgâr düğüm atmayı kimden öğrenmiş?"
+   ],
+   [
+    34,
+    6,
+    "ic",
+    "Nur iyi uyuyor. Öksürmüyor. Bir çocuk her sabah onun diktiği kâğıda bir gülümseme çiziyor."
+   ],
+   [
+    41.6,
+    6,
+    "ic",
+    "Mutlu bir yalan kurdum. Emanet de böyle başlamış olmalı."
+   ]
+  ]
+ },
+ "yayinla": {
+  "sure": 56,
+  "altyazi": [
+   [
+    2,
+    3.8,
+    "ic",
+    "Sabah, şehir ilk kez gökyüzünü okudu."
+   ],
+   [
+    7,
+    7,
+    "leyla",
+    "Sevgili hemşehrilerim. Ölü olduğu anlaşılan çalışanlarımıza ölüm izni verilecektir. Ücretsiz."
+   ],
+   [
+    15,
+    5.6,
+    "ic",
+    "Bozuk filtreler toplandı. Sema'nın kendi yazısı vardı, inkâr edemediler. Dip'te o gece kimse boğulmadı.",
+    "var:rapor"
+   ],
+   [
+    15,
+    5.6,
+    "ic",
+    "Bozuk filtrelerin üstüne 'yeni' etiketi yapıştırdılar. Elimde Sema'nın kendi yazısı yoktu.",
+    "!var:rapor"
+   ],
+   [
+    21.6,
+    5.0,
+    "ic",
+    "Rıza'ya söz vermiştim. En üste onun adını yazdım. Saati üçü bir geçe söktüler.",
+    [
+     "suclu_riza",
+     "riza_dost"
+    ]
+   ],
+   [
+    21.6,
+    5.0,
+    "ic",
+    "En üste Rıza'nın adını yazmıştım. Saati üçü bir geçe söktüler.",
+    [
+     "suclu_riza",
+     "!riza_dost"
+    ]
+   ],
+   [
+    21.6,
+    5.0,
+    "ic",
+    "En üste Kadir'in adını yazmıştım. Ece kâğıdı okudu, katladı, babasına vermedi.",
+    [
+     "suclu_kadir"
+    ]
+   ],
+   [
+    21.6,
+    5.0,
+    "ic",
+    "En üste Selim'in adını yazmıştım. Kendi tutuklama formunu kendisi doldurdu. Eksiksiz.",
+    [
+     "suclu_selim"
+    ]
+   ],
+   [
+    21.6,
+    5.0,
+    "ic",
+    "En üste Emanet'in adını yazmıştım. Adres bölümüne 'her yer' yazıp iade ettiler.",
+    [
+     "suclu_emanet"
+    ]
+   ],
+   [
+    21.6,
+    5.0,
+    "ic",
+    "En üste 'hepimiz' yazmıştım. İnsanlar kâğıdı okuyup birbirine baktı. Sonra yere.",
+    [
+     "suclu_hepsi"
+    ]
+   ],
+   [
+    21.6,
+    4.4,
+    "ic",
+    "Rıza'nın saati yürümeye başladı. Üçü bir geçti.",
+    [
+     "!suclu_riza",
+     "!suclu_kadir",
+     "!suclu_selim",
+     "!suclu_emanet",
+     "!suclu_hepsi"
+    ]
+   ],
+   [
+    27,
+    5,
+    "ic",
+    "Öğleden sonra Nur'u aldılar. Delil olduğu için.",
+    "!dosya_tamam"
+   ],
+   [
+    27,
+    5,
+    "ic",
+    "Öğleden sonra Nur'u almaya geldiler. Dosyada öyle biri yoktu. Kapıda kaldılar.",
+    "dosya_tamam"
+   ],
+   [
+    34,
+    4,
+    "ece",
+    "Artık herkes annemin adını biliyor."
+   ],
+   [
+    39,
+    3,
+    "ece",
+    "Annem hariç.",
+    "!dosya_tamam"
+   ],
+   [
+    39,
+    3,
+    "ece",
+    "Annem de öğreniyor. Her gün bir harf.",
+    "dosya_tamam"
+   ],
+   [
+    44.5,
+    3.2,
+    "ic",
+    "Binlerce kişiyi kurtardım. Bir kişiyi değil.",
+    "!dosya_tamam"
+   ],
+   [
+    44.5,
+    3.2,
+    "ic",
+    "Dosya kapandı. İçindeki kadın hâlâ makinenin başında.",
+    "dosya_tamam"
+   ],
+   [
+    49,
+    5,
+    "ic",
+    "Hesap böyledir. Doğru çıkar, yine de utanırsın."
+   ]
+  ]
+ }
+}

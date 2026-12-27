@@ -1,0 +1,30 @@
+{
+	"gruplar": {"kisi": "Kişiler", "yer": "Yerler", "saat": "Zaman", "esya": "Eşya", "soz": "Duyduklarım"},
+	"ogrenilen": [
+		{"id": "ece", "g": "kisi", "m": "Ece", "d": ["d_e_kapi"]},
+		{"id": "anne", "g": "kisi", "m": "Ece'nin annesi", "d": ["d_e_kapi"]},
+		{"id": "baba", "g": "kisi", "m": "Ece'nin babası", "d": ["d_e_yol"]},
+		{"id": "sevda", "g": "kisi", "m": "Sevda", "d": ["d_telefon"]},
+		{"id": "karsi_kisi", "g": "kisi", "m": "karşı penceredeki", "d": ["d_perde"]},
+		{"id": "atolye", "g": "yer", "m": "filtre atölyesi", "d": ["d_e_anne"]},
+		{"id": "ev", "g": "yer", "m": "Ece'nin evi", "d": ["d_e_yol"]},
+		{"id": "karsi", "g": "yer", "m": "karşı bina", "d": ["d_perde"]},
+		{"id": "kul14", "g": "saat", "m": "14 Kül", "d": ["d_e_anne"]},
+		{"id": "gece", "g": "saat", "m": "gece çıkıyor", "d": ["d_e_anne"]},
+		{"id": "sabah", "g": "saat", "m": "sabah geliyor", "d": ["d_e_anne"]},
+		{"id": "adim", "g": "saat", "m": "1412 adım", "d": ["d_e_yol"]},
+		{"id": "siren", "g": "saat", "m": "üçte siren", "d": ["d_uc"]},
+		{"id": "ayakkabi", "g": "esya", "m": "ıslak ayakkabı", "d": ["d_e_anne"]},
+		{"id": "kagit", "g": "esya", "m": "mühürlü ölüm kâğıdı", "d": ["d_e_anne"]},
+		{"id": "kese", "g": "esya", "m": "kese kâğıdından yüz", "d": ["d_e_kese"]},
+		{"id": "dugum", "g": "esya", "m": "sekiz biçiminde altı düğüm", "d": ["d_e_kese"]},
+		{"id": "dugme", "g": "esya", "m": "siyah düğme, dört delikli", "d": ["d_e_is"]},
+		{"id": "iplik", "g": "esya", "m": "ıslak iplik", "d": ["d_e_is"]},
+		{"id": "dogrudur", "g": "soz", "m": "annesi: 'Doğrudur'", "d": ["d_e_anne"]},
+		{"id": "sus", "g": "soz", "m": "babası: 'Sus'", "d": ["d_e_yol"]},
+		{"id": "rehin", "g": "soz", "m": "Ece: 'Yüzüm rehinde'", "d": ["d_e_kese"]},
+		{"id": "kimin", "g": "soz", "m": "Ece: 'Gece kimin annesi?'", "d": ["d_e_is"]},
+		{"id": "fark", "g": "soz", "m": "Ece: 'İlk ben fark ederim'", "d": ["d_e_kork"]}
+	],
+	"kalem": ["?", "neden?", "nerede?", "ne zaman?", "kim gördü?", "doğru mu?", "yalan mı?", "ile", "sonra", "sor:"]
+}
